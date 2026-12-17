@@ -1,0 +1,1201 @@
+Order ID,Order Date,Region,Category,Segment,Product,Sales,Quantity,Discount,Profit
+ORD-00901,07-01-2019,East,Office Supplies,Consumer,Paper,127.44,1,0.05,15.34
+ORD-00773,08-01-2019,South,Technology,Corporate,Laptop,2251,2,0.05,83.04
+ORD-00845,08-01-2019,North,Furniture,Home Office,Filing Cabinet,238.31,7,0,18.28
+ORD-00846,08-01-2019,East,Technology,Consumer,Laptop,690.89,4,0.3,20.34
+ORD-00381,08-01-2019,West,Technology,Consumer,Laptop,676.19,5,0.2,-8.76
+ORD-00465,10-01-2019,South,Office Supplies,Corporate,Pen Set,57.38,5,0.2,-2.96
+ORD-01190,11-01-2019,North,Office Supplies,Consumer,Paper,91.6,5,0.05,7.19
+ORD-00575,11-01-2019,East,Office Supplies,Consumer,Stapler,39.86,7,0.05,5.17
+ORD-00104,11-01-2019,West,Furniture,Corporate,Desk,408.13,6,0.15,-1.8
+ORD-00707,12-01-2019,East,Technology,Consumer,Laptop,1753.3,4,0.05,261.26
+ORD-01175,13-01-2019,East,Office Supplies,Corporate,Pen Set,12.15,4,0.05,2.72
+ORD-00303,15-01-2019,North,Technology,Consumer,Laptop,533.57,3,0.3,-8.82
+ORD-01070,16-01-2019,West,Furniture,Consumer,Office Chair,114.68,2,0,27.29
+ORD-00790,18-01-2019,North,Office Supplies,Corporate,Notebook,63.9,2,0.3,-0.26
+ORD-00801,18-01-2019,South,Office Supplies,Consumer,Stapler,66.11,4,0,5.96
+ORD-01121,21-01-2019,North,Technology,Home Office,Router,1278.89,4,0.15,44.53
+ORD-00410,21-01-2019,South,Furniture,Consumer,Bookshelf,278.93,6,0.2,-18.34
+ORD-01038,22-01-2019,West,Furniture,Home Office,Office Chair,324.87,4,0.1,10.63
+ORD-00839,22-01-2019,West,Technology,Corporate,Monitor,1326.48,2,0.2,41.01
+ORD-00889,24-01-2019,West,Furniture,Home Office,Desk,700.29,1,0.4,-36.88
+ORD-00415,27-01-2019,South,Technology,Consumer,Keyboard,704.64,4,0.3,-9.36
+ORD-00478,27-01-2019,South,Furniture,Home Office,Office Chair,653.55,3,0.15,14.35
+ORD-00233,29-01-2019,South,Office Supplies,Consumer,Binder,77.64,1,0.05,3
+ORD-00540,31-01-2019,East,Furniture,Consumer,Bookshelf,360.43,5,0.2,38.23
+ORD-00300,01-02-2019,East,Furniture,Consumer,Filing Cabinet,351.93,4,0,66.11
+ORD-00369,02-02-2019,East,Office Supplies,Consumer,Notebook,67.54,7,0.1,10.18
+ORD-01167,02-02-2019,West,Office Supplies,Consumer,Binder,36.28,4,0.05,7.5
+ORD-00170,03-02-2019,East,Office Supplies,Corporate,Notebook,25.72,6,0.2,-0.12
+ORD-00272,03-02-2019,North,Office Supplies,Corporate,Pen Set,22.95,6,0.15,0.52
+ORD-00821,05-02-2019,East,Technology,Corporate,Printer,1346.75,6,0,260.68
+ORD-00454,06-02-2019,North,Office Supplies,Consumer,Binder,55.78,2,0.05,8.95
+ORD-00429,06-02-2019,East,Furniture,Home Office,Bookshelf,483.54,7,0,120.21
+ORD-01180,06-02-2019,South,Technology,Home Office,Keyboard,1549.84,3,0.15,115.87
+ORD-00830,12-02-2019,South,Furniture,Corporate,Bookshelf,411.71,4,0.15,60.53
+ORD-00138,15-02-2019,South,Office Supplies,Consumer,Paper,37.27,4,0.05,6.52
+ORD-00385,16-02-2019,North,Office Supplies,Consumer,Notebook,54.46,7,0.1,2.71
+ORD-00787,17-02-2019,East,Office Supplies,Home Office,Pen Set,117.57,2,0.05,17.5
+ORD-00147,20-02-2019,South,Furniture,Corporate,Table,1494.2,7,0,367.58
+ORD-00663,21-02-2019,South,Furniture,Home Office,Bookshelf,1072.55,5,0.2,-7.84
+ORD-00844,22-02-2019,North,Technology,Corporate,Laptop,2004.16,6,0.1,316.5
+ORD-00970,22-02-2019,South,Technology,Consumer,Keyboard,1909.61,4,0,230.19
+ORD-00328,24-02-2019,West,Office Supplies,Home Office,Pen Set,27.7,7,0,6.33
+ORD-00117,24-02-2019,East,Office Supplies,Consumer,Stapler,27.88,5,0,5.7
+ORD-00870,28-02-2019,North,Office Supplies,Consumer,Notebook,62.37,5,0.05,10.37
+ORD-01019,02-03-2019,West,Office Supplies,Consumer,Paper,66.25,7,0.1,8.33
+ORD-01099,02-03-2019,West,Office Supplies,Corporate,Binder,85.3,6,0.05,7.81
+ORD-00250,02-03-2019,West,Office Supplies,Consumer,Notebook,173.15,7,0.3,5.72
+ORD-00902,03-03-2019,West,Office Supplies,Corporate,Paper,66.75,6,0.05,12.85
+ORD-00817,05-03-2019,East,Furniture,Consumer,Filing Cabinet,90.92,1,0.3,1.54
+ORD-00562,05-03-2019,East,Furniture,Consumer,Filing Cabinet,189.91,7,0,18.03
+ORD-00056,05-03-2019,South,Technology,Consumer,Router,2435.41,5,0.4,-254.11
+ORD-00811,06-03-2019,West,Technology,Corporate,Monitor,478.2,6,0.1,60.46
+ORD-01110,07-03-2019,South,Office Supplies,Consumer,Paper,8.46,1,0.15,0.19
+ORD-00352,07-03-2019,North,Furniture,Consumer,Desk,341.21,1,0.15,48.12
+ORD-00397,07-03-2019,East,Furniture,Consumer,Filing Cabinet,202.09,7,0.1,19.9
+ORD-00574,13-03-2019,West,Furniture,Consumer,Desk,299.28,7,0.1,30.61
+ORD-00699,15-03-2019,East,Technology,Consumer,Router,1133.32,2,0.2,66.19
+ORD-00848,17-03-2019,East,Technology,Corporate,Printer,907.45,5,0.05,118.84
+ORD-00584,17-03-2019,North,Furniture,Corporate,Office Chair,1348.55,6,0.1,182.78
+ORD-00546,19-03-2019,South,Furniture,Consumer,Filing Cabinet,266.72,6,0.15,51.54
+ORD-00887,19-03-2019,West,Furniture,Home Office,Desk,367.2,3,0.4,23.26
+ORD-00898,21-03-2019,East,Furniture,Consumer,Office Chair,357.74,3,0,59.93
+ORD-00542,22-03-2019,West,Furniture,Corporate,Filing Cabinet,327.59,1,0,69.95
+ORD-01026,23-03-2019,East,Technology,Home Office,Laptop,1556.91,6,0.05,180.17
+ORD-01021,23-03-2019,North,Furniture,Consumer,Table,257.95,3,0.2,6.05
+ORD-00858,25-03-2019,South,Office Supplies,Consumer,Paper,50.35,1,0.3,-3.98
+ORD-01136,26-03-2019,East,Office Supplies,Consumer,Paper,28.46,3,0.1,-0.02
+ORD-00150,27-03-2019,West,Technology,Consumer,Router,217.16,7,0,21.02
+ORD-00619,31-03-2019,East,Furniture,Consumer,Desk,1600,3,0,397.84
+ORD-00036,04-04-2019,North,Furniture,Corporate,Filing Cabinet,568.33,6,0,93.93
+ORD-00279,05-04-2019,East,Furniture,Consumer,Bookshelf,1149.06,7,0,293.41
+ORD-01035,08-04-2019,West,Office Supplies,Consumer,Stapler,82.2,6,0.15,7.84
+ORD-00518,08-04-2019,West,Technology,Consumer,Keyboard,1214.89,6,0,131.93
+ORD-00387,09-04-2019,South,Technology,Corporate,Router,1350.21,6,0.2,110.2
+ORD-00045,10-04-2019,East,Furniture,Corporate,Desk,237.65,2,0.15,16.34
+ORD-00899,13-04-2019,South,Office Supplies,Consumer,Paper,84.93,3,0.15,10.44
+ORD-01022,16-04-2019,East,Office Supplies,Consumer,Pen Set,23.81,5,0,0.98
+ORD-00659,16-04-2019,East,Furniture,Home Office,Filing Cabinet,458.86,1,0.15,35.17
+ORD-00069,22-04-2019,South,Office Supplies,Corporate,Pen Set,18.75,2,0.05,4.61
+ORD-01055,22-04-2019,West,Technology,Home Office,Printer,768.55,4,0,164.11
+ORD-01027,24-04-2019,South,Office Supplies,Corporate,Stapler,54.63,1,0.05,9.27
+ORD-00217,26-04-2019,West,Furniture,Consumer,Desk,244.3,6,0.15,10.13
+ORD-00127,26-04-2019,North,Office Supplies,Corporate,Notebook,56.05,3,0,4.34
+ORD-01096,27-04-2019,East,Furniture,Consumer,Office Chair,706.72,5,0.1,48.96
+ORD-00439,29-04-2019,South,Office Supplies,Consumer,Paper,39.08,4,0.3,1.43
+ORD-00280,01-05-2019,East,Furniture,Consumer,Bookshelf,598.64,4,0,109.86
+ORD-01122,03-05-2019,North,Furniture,Corporate,Desk,510.56,4,0.1,91.28
+ORD-00431,04-05-2019,East,Office Supplies,Corporate,Binder,30.97,3,0.15,1.49
+ORD-00246,04-05-2019,West,Furniture,Corporate,Bookshelf,480.24,3,0.2,-31.25
+ORD-00678,04-05-2019,North,Furniture,Corporate,Table,171.86,1,0.1,11.46
+ORD-00881,06-05-2019,South,Technology,Corporate,Printer,743.34,3,0,143.39
+ORD-00007,06-05-2019,West,Furniture,Corporate,Office Chair,221.95,5,0.2,29.82
+ORD-00753,07-05-2019,South,Office Supplies,Consumer,Binder,31.95,4,0.1,6.89
+ORD-00196,09-05-2019,South,Technology,Consumer,Keyboard,787.41,2,0,195.18
+ORD-00728,09-05-2019,East,Technology,Consumer,Laptop,519.43,5,0.1,81.2
+ORD-00001,11-05-2019,South,Office Supplies,Home Office,Binder,37,1,0,6.94
+ORD-00695,12-05-2019,South,Technology,Corporate,Router,473.29,5,0,84.55
+ORD-00172,12-05-2019,East,Technology,Corporate,Laptop,548.58,4,0.3,-16.46
+ORD-00133,13-05-2019,North,Technology,Consumer,Monitor,388.95,3,0.1,52.01
+ORD-00359,13-05-2019,South,Office Supplies,Corporate,Notebook,63.64,4,0.1,7.58
+ORD-00826,13-05-2019,South,Office Supplies,Corporate,Paper,94.88,4,0.2,10.54
+ORD-00033,15-05-2019,North,Office Supplies,Consumer,Binder,56.21,7,0.2,-1.58
+ORD-00910,15-05-2019,East,Office Supplies,Corporate,Paper,29.2,4,0.2,4
+ORD-00951,17-05-2019,North,Furniture,Consumer,Table,820.96,3,0.2,32.21
+ORD-00581,17-05-2019,West,Technology,Corporate,Monitor,2744.78,2,0.4,-255.06
+ORD-00010,18-05-2019,South,Furniture,Corporate,Filing Cabinet,407.99,4,0,35.49
+ORD-00243,19-05-2019,East,Office Supplies,Home Office,Notebook,25.95,4,0.05,2.72
+ORD-00376,19-05-2019,East,Office Supplies,Consumer,Notebook,26.1,1,0.15,1.62
+ORD-00700,19-05-2019,South,Office Supplies,Consumer,Notebook,127.55,2,0.05,27.35
+ORD-00674,19-05-2019,East,Office Supplies,Consumer,Binder,38.94,7,0.2,1.18
+ORD-00977,20-05-2019,West,Office Supplies,Consumer,Paper,17.24,6,0.1,3.3
+ORD-00791,20-05-2019,West,Technology,Consumer,Monitor,971.74,2,0.05,183.41
+ORD-00218,21-05-2019,East,Furniture,Consumer,Table,1600,3,0.2,23.69
+ORD-00087,23-05-2019,South,Furniture,Consumer,Table,377.38,5,0,45.92
+ORD-00588,25-05-2019,West,Furniture,Consumer,Office Chair,305.86,1,0.15,17.47
+ORD-00891,27-05-2019,North,Technology,Consumer,Keyboard,879.84,3,0.2,119.67
+ORD-00580,29-05-2019,North,Office Supplies,Consumer,Stapler,12.48,3,0.05,0.1
+ORD-00258,01-06-2019,West,Office Supplies,Consumer,Pen Set,170.04,6,0.2,-7.94
+ORD-01166,03-06-2019,North,Office Supplies,Consumer,Pen Set,34.71,1,0.4,-1.5
+ORD-00516,03-06-2019,North,Furniture,Corporate,Office Chair,287.58,7,0.1,39.47
+ORD-00460,04-06-2019,East,Office Supplies,Corporate,Pen Set,127.85,3,0.4,0.08
+ORD-00818,05-06-2019,East,Technology,Consumer,Monitor,448.32,7,0.1,78.58
+ORD-00171,05-06-2019,North,Furniture,Home Office,Table,519.92,7,0,41.84
+ORD-00583,05-06-2019,North,Furniture,Consumer,Desk,353.25,1,0.15,5.66
+ORD-00322,07-06-2019,West,Furniture,Consumer,Desk,764.38,3,0.05,80.9
+ORD-00310,08-06-2019,South,Furniture,Consumer,Bookshelf,497.76,6,0,26.26
+ORD-00480,09-06-2019,South,Office Supplies,Corporate,Pen Set,78.24,1,0.2,3.46
+ORD-00808,11-06-2019,North,Furniture,Corporate,Table,291.46,7,0.4,12.67
+ORD-00873,16-06-2019,North,Office Supplies,Consumer,Notebook,57.69,5,0.2,4.2
+ORD-00501,16-06-2019,North,Technology,Consumer,Printer,802.95,3,0.05,23.84
+ORD-00120,17-06-2019,West,Technology,Consumer,Laptop,514.13,4,0.1,81.83
+ORD-00538,18-06-2019,South,Office Supplies,Corporate,Pen Set,31.61,5,0.2,1.51
+ORD-01020,19-06-2019,North,Technology,Corporate,Keyboard,436.55,7,0.15,-5.2
+ORD-00365,19-06-2019,West,Technology,Consumer,Router,654,7,0.2,92.58
+ORD-00726,21-06-2019,West,Furniture,Corporate,Bookshelf,250,2,0.1,9.2
+ORD-00198,22-06-2019,North,Office Supplies,Consumer,Stapler,102.76,2,0.3,7.38
+ORD-00313,23-06-2019,West,Furniture,Corporate,Desk,437.53,6,0.1,27.38
+ORD-00497,23-06-2019,North,Technology,Corporate,Printer,1926.86,3,0.1,54.16
+ORD-00778,23-06-2019,West,Technology,Consumer,Laptop,3000,7,0.3,62.5
+ORD-00724,24-06-2019,West,Office Supplies,Consumer,Notebook,44.55,6,0.15,0.32
+ORD-01050,24-06-2019,West,Office Supplies,Corporate,Pen Set,180,4,0.4,-17.79
+ORD-00946,24-06-2019,South,Technology,Home Office,Keyboard,1922.94,6,0,362.35
+ORD-01157,25-06-2019,North,Furniture,Home Office,Desk,639.82,7,0.05,160.18
+ORD-00863,25-06-2019,North,Office Supplies,Corporate,Notebook,44.01,1,0,5.08
+ORD-00418,27-06-2019,West,Technology,Corporate,Laptop,457.35,6,0.15,70.22
+ORD-00784,28-06-2019,West,Furniture,Consumer,Table,1009.61,6,0.15,42.64
+ORD-00386,29-06-2019,West,Furniture,Corporate,Table,1255.78,4,0.15,106.03
+ORD-00783,29-06-2019,East,Furniture,Home Office,Desk,401.03,3,0.05,32.38
+ORD-00436,30-06-2019,East,Technology,Corporate,Laptop,659.77,4,0.1,121.73
+ORD-00874,02-07-2019,South,Office Supplies,Consumer,Stapler,36.8,7,0.15,2.33
+ORD-00157,04-07-2019,South,Office Supplies,Consumer,Binder,25.91,2,0,1.08
+ORD-00759,06-07-2019,East,Office Supplies,Home Office,Stapler,23.31,5,0,2.41
+ORD-00221,06-07-2019,North,Office Supplies,Consumer,Notebook,59.73,7,0.05,7.13
+ORD-00018,07-07-2019,South,Office Supplies,Consumer,Binder,28.98,5,0.15,0.49
+ORD-01005,07-07-2019,North,Furniture,Corporate,Filing Cabinet,633.77,3,0,107.38
+ORD-00945,08-07-2019,South,Office Supplies,Consumer,Pen Set,46.75,4,0.4,-2.55
+ORD-00705,08-07-2019,West,Furniture,Consumer,Table,322.51,7,0.05,62.51
+ORD-00074,09-07-2019,East,Technology,Corporate,Printer,515.61,7,0.05,115.57
+ORD-00434,11-07-2019,West,Technology,Consumer,Laptop,634.44,2,0.4,-32.71
+ORD-00414,12-07-2019,West,Office Supplies,Consumer,Paper,17.88,2,0.1,3.76
+ORD-00670,13-07-2019,South,Office Supplies,Corporate,Binder,41.86,1,0,5.28
+ORD-00443,13-07-2019,East,Office Supplies,Consumer,Notebook,59.28,3,0.3,0.96
+ORD-00948,15-07-2019,West,Furniture,Consumer,Desk,456.09,3,0.3,-26.97
+ORD-00604,16-07-2019,East,Technology,Consumer,Router,1534.71,3,0.1,72.06
+ORD-00823,19-07-2019,South,Furniture,Corporate,Table,591.15,3,0,104.02
+ORD-00682,20-07-2019,South,Furniture,Consumer,Filing Cabinet,893.11,7,0.1,36.63
+ORD-00721,23-07-2019,South,Furniture,Corporate,Office Chair,337.02,4,0.2,-20.01
+ORD-00241,24-07-2019,North,Furniture,Home Office,Desk,564.33,6,0.2,-14.86
+ORD-00100,24-07-2019,South,Furniture,Consumer,Desk,1167.73,6,0.05,60.54
+ORD-00306,24-07-2019,East,Technology,Consumer,Keyboard,1842.37,7,0.3,-120.08
+ORD-00118,24-07-2019,North,Technology,Corporate,Monitor,849.69,6,0.3,-2.92
+ORD-00769,24-07-2019,North,Office Supplies,Corporate,Binder,46.29,2,0.1,5.6
+ORD-00620,24-07-2019,North,Technology,Home Office,Monitor,314,5,0,15.34
+ORD-00462,25-07-2019,East,Technology,Corporate,Laptop,787.57,2,0.05,187.76
+ORD-01090,26-07-2019,South,Furniture,Consumer,Office Chair,572.24,5,0,140.57
+ORD-00329,26-07-2019,East,Furniture,Consumer,Office Chair,165.06,1,0.05,3.2
+ORD-01187,28-07-2019,South,Furniture,Consumer,Desk,427.12,7,0.3,-12.76
+ORD-00834,28-07-2019,North,Office Supplies,Consumer,Paper,32.34,1,0.1,4.37
+ORD-01063,30-07-2019,West,Furniture,Consumer,Table,487.2,3,0.15,49.28
+ORD-00408,30-07-2019,South,Office Supplies,Consumer,Binder,144.31,3,0.3,9
+ORD-00528,30-07-2019,East,Furniture,Consumer,Office Chair,1161.45,2,0,298.94
+ORD-00256,31-07-2019,South,Office Supplies,Corporate,Pen Set,81.75,7,0.3,0.2
+ORD-00924,01-08-2019,West,Office Supplies,Home Office,Binder,28.76,5,0.15,2.9
+ORD-00522,02-08-2019,North,Furniture,Home Office,Table,135.64,1,0.1,18.72
+ORD-00752,04-08-2019,West,Office Supplies,Consumer,Stapler,16.98,5,0,4.53
+ORD-00975,05-08-2019,North,Technology,Consumer,Keyboard,1229.57,2,0.2,139.98
+ORD-00938,05-08-2019,East,Office Supplies,Corporate,Paper,40.41,5,0,10.03
+ORD-00457,05-08-2019,West,Technology,Home Office,Keyboard,785.29,7,0,209.1
+ORD-01104,09-08-2019,East,Technology,Consumer,Keyboard,895.75,7,0.1,138.21
+ORD-00357,10-08-2019,West,Furniture,Corporate,Filing Cabinet,170.93,5,0.3,2.27
+ORD-00273,10-08-2019,West,Furniture,Corporate,Office Chair,418.74,1,0,67.12
+ORD-00182,11-08-2019,West,Office Supplies,Consumer,Binder,44.55,3,0,11.69
+ORD-00390,12-08-2019,West,Technology,Consumer,Printer,288.33,2,0.3,-1.08
+ORD-00536,13-08-2019,South,Office Supplies,Corporate,Binder,152.9,4,0.05,20.26
+ORD-01046,13-08-2019,South,Office Supplies,Consumer,Notebook,45.8,3,0.05,1.92
+ORD-00961,13-08-2019,West,Office Supplies,Consumer,Pen Set,61.1,4,0.3,0.41
+ORD-00058,14-08-2019,South,Furniture,Consumer,Desk,280.61,6,0.1,25.57
+ORD-00884,15-08-2019,North,Office Supplies,Consumer,Stapler,43.89,5,0,6.6
+ORD-00533,16-08-2019,North,Technology,Consumer,Router,463.14,6,0.3,1.77
+ORD-00847,17-08-2019,West,Technology,Corporate,Router,1118.02,1,0.15,90.97
+ORD-00750,19-08-2019,North,Furniture,Consumer,Table,388.95,2,0.3,-7.95
+ORD-00937,19-08-2019,West,Furniture,Consumer,Bookshelf,199.9,2,0.15,11.52
+ORD-00083,23-08-2019,North,Office Supplies,Corporate,Pen Set,25.62,6,0.05,1.2
+ORD-00178,24-08-2019,North,Technology,Consumer,Monitor,307.23,4,0.4,-30.75
+ORD-00287,24-08-2019,South,Office Supplies,Corporate,Pen Set,20.97,2,0.2,2.28
+ORD-01076,28-08-2019,West,Furniture,Consumer,Table,251.15,7,0,13.17
+ORD-00350,29-08-2019,South,Furniture,Consumer,Office Chair,585.1,1,0.15,38.64
+ORD-00532,30-08-2019,East,Office Supplies,Consumer,Notebook,78.28,7,0,15.38
+ORD-00041,30-08-2019,East,Furniture,Consumer,Desk,389.34,5,0.1,40.21
+ORD-00623,30-08-2019,West,Technology,Consumer,Monitor,1338.37,4,0.3,13.39
+ORD-00467,31-08-2019,South,Technology,Corporate,Laptop,543.22,6,0.05,119.22
+ORD-00187,31-08-2019,West,Furniture,Corporate,Desk,335.05,6,0.2,20.32
+ORD-01078,31-08-2019,South,Office Supplies,Corporate,Stapler,19.6,7,0.2,2.08
+ORD-00168,01-09-2019,North,Technology,Consumer,Monitor,1318.9,4,0,368.94
+ORD-00703,03-09-2019,West,Technology,Corporate,Printer,1259.99,1,0,183.61
+ORD-00685,05-09-2019,West,Technology,Consumer,Monitor,967.28,3,0.05,163.68
+ORD-01193,06-09-2019,North,Furniture,Corporate,Table,618.03,7,0.1,55.61
+ORD-00262,07-09-2019,East,Furniture,Corporate,Desk,563.04,6,0,155.1
+ORD-00704,08-09-2019,South,Technology,Corporate,Router,1190.39,5,0.3,25.6
+ORD-01032,10-09-2019,West,Office Supplies,Consumer,Notebook,180,7,0.15,25.03
+ORD-00908,10-09-2019,South,Furniture,Home Office,Table,319.28,1,0.4,3.56
+ORD-00411,12-09-2019,East,Technology,Corporate,Laptop,562.47,2,0.1,20.86
+ORD-00259,13-09-2019,South,Furniture,Corporate,Office Chair,716.52,2,0.05,39.86
+ORD-00544,13-09-2019,West,Furniture,Consumer,Desk,1485.83,7,0.15,100.69
+ORD-00761,15-09-2019,East,Office Supplies,Home Office,Paper,100.89,7,0.15,4.07
+ORD-00661,16-09-2019,North,Technology,Consumer,Keyboard,346.17,5,0.2,17.31
+ORD-00230,16-09-2019,South,Office Supplies,Consumer,Stapler,38.88,5,0.3,1.69
+ORD-01174,17-09-2019,West,Technology,Consumer,Monitor,1197.81,6,0.3,76.72
+ORD-00392,19-09-2019,West,Office Supplies,Corporate,Paper,30.6,6,0.4,-0.58
+ORD-00251,20-09-2019,North,Technology,Home Office,Laptop,997.97,4,0,204.06
+ORD-00349,22-09-2019,West,Technology,Corporate,Printer,1367.31,4,0,195.87
+ORD-01106,22-09-2019,West,Office Supplies,Consumer,Paper,60.47,7,0.1,2.46
+ORD-00469,23-09-2019,North,Technology,Consumer,Printer,394.72,5,0.15,34.53
+ORD-00564,23-09-2019,North,Technology,Consumer,Router,809.15,2,0.15,31.16
+ORD-00023,24-09-2019,West,Office Supplies,Consumer,Binder,42.65,6,0,8.05
+ORD-00635,25-09-2019,North,Office Supplies,Corporate,Binder,17.78,7,0.3,-0.17
+ORD-00912,26-09-2019,North,Furniture,Consumer,Table,1305.72,2,0.15,20.54
+ORD-00253,02-10-2019,West,Office Supplies,Consumer,Paper,52.97,7,0,10.16
+ORD-00072,04-10-2019,East,Office Supplies,Home Office,Stapler,60.55,3,0.4,-4.26
+ORD-01178,07-10-2019,South,Technology,Home Office,Laptop,512.93,3,0.3,-32.28
+ORD-00523,08-10-2019,West,Office Supplies,Consumer,Paper,29.14,2,0,1.56
+ORD-01113,09-10-2019,West,Office Supplies,Corporate,Paper,86.55,2,0,16.08
+ORD-00888,10-10-2019,South,Office Supplies,Home Office,Paper,59.75,3,0.15,3.93
+ORD-01115,11-10-2019,South,Office Supplies,Corporate,Stapler,67.47,3,0.05,6.8
+ORD-00543,12-10-2019,West,Technology,Home Office,Keyboard,598.43,5,0.15,90.18
+ORD-00052,12-10-2019,West,Technology,Consumer,Laptop,297.21,3,0.2,10.55
+ORD-00398,14-10-2019,North,Office Supplies,Consumer,Notebook,70.7,3,0.15,4.61
+ORD-00993,15-10-2019,West,Technology,Consumer,Printer,873.56,5,0,153.48
+ORD-00838,17-10-2019,East,Furniture,Consumer,Filing Cabinet,228.96,3,0.3,15.31
+ORD-00426,19-10-2019,South,Furniture,Corporate,Table,767.01,3,0.1,99.73
+ORD-00102,20-10-2019,South,Furniture,Consumer,Table,719.75,2,0.3,26.69
+ORD-01085,20-10-2019,North,Office Supplies,Corporate,Binder,27.95,5,0.05,2.61
+ORD-00872,22-10-2019,North,Office Supplies,Consumer,Notebook,13.01,4,0.1,1.2
+ORD-00009,22-10-2019,East,Office Supplies,Consumer,Binder,36.31,7,0.1,3.4
+ORD-00224,23-10-2019,East,Furniture,Corporate,Office Chair,205.44,3,0,15.44
+ORD-00664,23-10-2019,West,Office Supplies,Corporate,Pen Set,23.74,5,0.15,3.94
+ORD-00653,23-10-2019,North,Office Supplies,Consumer,Pen Set,32.41,3,0,2.55
+ORD-00339,24-10-2019,West,Technology,Consumer,Laptop,614.35,5,0.2,1.19
+ORD-00735,01-11-2019,West,Technology,Consumer,Laptop,2411.28,2,0.3,-70.43
+ORD-01072,02-11-2019,East,Office Supplies,Corporate,Notebook,82.25,4,0.3,0.7
+ORD-00142,10-11-2019,North,Office Supplies,Consumer,Pen Set,74.88,1,0.3,-6.56
+ORD-00964,14-11-2019,West,Furniture,Consumer,Bookshelf,479.84,1,0.4,-7.42
+ORD-00903,17-11-2019,South,Office Supplies,Corporate,Stapler,49.63,6,0,10.61
+ORD-00363,23-11-2019,North,Office Supplies,Corporate,Binder,44.73,1,0.2,0.47
+ORD-00976,26-11-2019,North,Office Supplies,Consumer,Binder,82.93,3,0.05,20.25
+ORD-00032,28-11-2019,West,Technology,Consumer,Printer,1456.93,5,0.2,-14.79
+ORD-00078,28-11-2019,South,Office Supplies,Corporate,Binder,53.98,2,0,8.59
+ORD-00567,30-11-2019,West,Furniture,Home Office,Office Chair,320.73,1,0.05,70.62
+ORD-00412,02-12-2019,East,Office Supplies,Consumer,Notebook,39.16,1,0.15,0.1
+ORD-00326,03-12-2019,South,Office Supplies,Home Office,Paper,14,7,0.1,0.59
+ORD-00626,06-12-2019,West,Technology,Corporate,Laptop,702.16,3,0,54.65
+ORD-00486,06-12-2019,East,Furniture,Corporate,Desk,382.51,2,0.15,61.44
+ORD-01112,07-12-2019,South,Furniture,Home Office,Office Chair,374.65,4,0.15,-4.4
+ORD-00148,08-12-2019,South,Technology,Corporate,Router,497.4,5,0.1,80.66
+ORD-00637,10-12-2019,North,Office Supplies,Home Office,Binder,50.08,1,0.1,6.7
+ORD-00719,11-12-2019,East,Office Supplies,Home Office,Stapler,41.12,3,0.4,-4.4
+ORD-00510,12-12-2019,North,Technology,Consumer,Monitor,1367.27,2,0.05,205.73
+ORD-00327,12-12-2019,North,Office Supplies,Consumer,Pen Set,24.36,5,0.1,1.85
+ORD-00566,12-12-2019,West,Office Supplies,Corporate,Pen Set,40.8,4,0.4,-3.7
+ORD-00189,15-12-2019,West,Technology,Consumer,Router,139.87,5,0.05,24.64
+ORD-00854,15-12-2019,West,Technology,Consumer,Printer,2130.59,5,0,552.76
+ORD-01047,16-12-2019,South,Furniture,Consumer,Desk,1600,7,0.15,163.55
+ORD-00097,16-12-2019,East,Office Supplies,Consumer,Paper,56.93,2,0.2,5.09
+ORD-00593,17-12-2019,West,Office Supplies,Corporate,Notebook,16.38,2,0.1,0.94
+ORD-00832,18-12-2019,East,Office Supplies,Corporate,Pen Set,66.3,3,0.4,-3.27
+ORD-00384,19-12-2019,South,Furniture,Corporate,Desk,321.77,3,0.05,20.2
+ORD-01124,22-12-2019,East,Office Supplies,Consumer,Notebook,52.61,4,0,10.43
+ORD-01107,23-12-2019,North,Technology,Corporate,Laptop,535.73,3,0.05,97.22
+ORD-00315,23-12-2019,West,Furniture,Consumer,Bookshelf,916.9,2,0.2,-25.32
+ORD-00857,24-12-2019,North,Office Supplies,Corporate,Pen Set,18.55,3,0.1,1.5
+ORD-00119,25-12-2019,East,Office Supplies,Consumer,Paper,25.25,4,0.2,2.48
+ORD-00989,26-12-2019,South,Technology,Home Office,Router,975.57,3,0.4,-73.12
+ORD-01013,26-12-2019,West,Office Supplies,Home Office,Notebook,28.79,2,0.05,0.87
+ORD-00831,26-12-2019,West,Furniture,Consumer,Bookshelf,387.5,5,0.1,9.82
+ORD-00508,29-12-2019,South,Office Supplies,Corporate,Pen Set,59.65,7,0,10.85
+ORD-00925,29-12-2019,East,Furniture,Consumer,Office Chair,608.7,2,0,111.63
+ORD-00617,31-12-2019,South,Furniture,Consumer,Bookshelf,615.51,3,0.1,-2.3
+ORD-00568,31-12-2019,East,Office Supplies,Consumer,Paper,77.97,3,0,3.35
+ORD-00483,01-01-2020,West,Office Supplies,Home Office,Stapler,20.83,2,0.05,0.83
+ORD-00696,06-01-2020,South,Office Supplies,Consumer,Paper,51.54,7,0.15,2.93
+ORD-00919,07-01-2020,North,Furniture,Corporate,Bookshelf,468.21,1,0.15,44.54
+ORD-00346,09-01-2020,North,Technology,Corporate,Monitor,465.1,4,0.15,59.43
+ORD-00933,12-01-2020,East,Office Supplies,Consumer,Stapler,73.09,1,0.2,0.26
+ORD-01179,14-01-2020,South,Technology,Corporate,Laptop,749.61,6,0.1,129.99
+ORD-00211,17-01-2020,North,Furniture,Consumer,Bookshelf,309.85,6,0,60.79
+ORD-00380,19-01-2020,North,Technology,Home Office,Monitor,728.62,4,0.3,-47.95
+ORD-00209,21-01-2020,East,Furniture,Consumer,Office Chair,315.76,4,0.2,24.77
+ORD-00206,24-01-2020,North,Technology,Consumer,Printer,1143.79,3,0.15,136.64
+ORD-00618,25-01-2020,East,Office Supplies,Consumer,Pen Set,47.07,2,0.05,3.9
+ORD-00292,26-01-2020,West,Technology,Corporate,Router,748.56,5,0.15,99
+ORD-01011,28-01-2020,South,Furniture,Consumer,Bookshelf,751.31,2,0,187.38
+ORD-00509,28-01-2020,West,Office Supplies,Corporate,Pen Set,33.07,5,0.15,4.68
+ORD-01123,28-01-2020,East,Furniture,Home Office,Office Chair,455.87,1,0.05,81.64
+ORD-00744,31-01-2020,East,Furniture,Consumer,Bookshelf,496.61,4,0.05,114.89
+ORD-00890,31-01-2020,South,Office Supplies,Consumer,Stapler,66.96,1,0.15,7.74
+ORD-00779,31-01-2020,East,Furniture,Corporate,Table,349.95,3,0.05,50.38
+ORD-00216,02-02-2020,West,Office Supplies,Corporate,Pen Set,11.74,2,0,0.79
+ORD-00505,05-02-2020,North,Office Supplies,Corporate,Notebook,44.25,7,0,8.26
+ORD-00281,08-02-2020,South,Office Supplies,Corporate,Notebook,70.28,5,0.15,1.3
+ORD-00111,09-02-2020,West,Furniture,Consumer,Filing Cabinet,296.85,5,0,78.28
+ORD-00039,09-02-2020,West,Technology,Consumer,Keyboard,1007.67,2,0.05,125.01
+ORD-00143,09-02-2020,West,Office Supplies,Home Office,Binder,80.6,5,0.1,7.49
+ORD-00950,11-02-2020,South,Furniture,Consumer,Filing Cabinet,583.7,2,0.15,55.79
+ORD-01192,11-02-2020,South,Technology,Corporate,Laptop,643.81,3,0.15,50.01
+ORD-00413,13-02-2020,South,Technology,Consumer,Keyboard,1776.3,3,0.05,204.04
+ORD-00399,14-02-2020,West,Furniture,Corporate,Filing Cabinet,313.66,2,0,69
+ORD-01028,14-02-2020,North,Furniture,Corporate,Table,597.55,1,0.3,-66.91
+ORD-00314,15-02-2020,West,Office Supplies,Corporate,Paper,68.01,5,0.15,-3.08
+ORD-00152,16-02-2020,South,Furniture,Corporate,Desk,229.29,4,0,9.68
+ORD-00573,17-02-2020,South,Furniture,Consumer,Table,225.84,7,0.2,25.01
+ORD-00814,19-02-2020,West,Technology,Consumer,Keyboard,821.54,4,0.1,122.42
+ORD-00534,20-02-2020,East,Furniture,Consumer,Table,126.99,4,0.15,8.3
+ORD-00299,20-02-2020,North,Furniture,Consumer,Office Chair,1052.05,6,0.2,60.66
+ORD-00450,23-02-2020,North,Office Supplies,Home Office,Binder,180,6,0.1,18.45
+ORD-00481,25-02-2020,North,Office Supplies,Consumer,Notebook,30.19,5,0.3,-0.09
+ORD-00855,25-02-2020,South,Office Supplies,Corporate,Notebook,44.35,7,0.2,-1.37
+ORD-00660,25-02-2020,West,Office Supplies,Consumer,Pen Set,110.82,4,0.1,4.82
+ORD-00096,26-02-2020,East,Furniture,Consumer,Table,587.94,3,0.2,89.42
+ORD-00841,27-02-2020,North,Technology,Corporate,Laptop,497.29,2,0,125.18
+ORD-00495,28-02-2020,East,Furniture,Consumer,Bookshelf,899.06,3,0.05,92.98
+ORD-00342,01-03-2020,West,Office Supplies,Home Office,Stapler,31.5,7,0.2,0.2
+ORD-01114,02-03-2020,West,Office Supplies,Consumer,Pen Set,110.75,2,0.2,13.23
+ORD-00154,04-03-2020,South,Technology,Consumer,Router,675.61,5,0.15,38.27
+ORD-00271,06-03-2020,East,Technology,Home Office,Router,821.13,2,0.05,38.71
+ORD-00796,07-03-2020,North,Technology,Corporate,Monitor,459.57,7,0.05,51.08
+ORD-00419,09-03-2020,North,Technology,Consumer,Laptop,261.6,7,0.2,42.13
+ORD-00638,09-03-2020,South,Office Supplies,Consumer,Stapler,37.32,3,0,6.82
+ORD-00353,12-03-2020,North,Technology,Consumer,Printer,454.43,6,0.4,19.88
+ORD-00971,12-03-2020,South,Furniture,Home Office,Office Chair,1138.44,6,0,52.25
+ORD-00263,14-03-2020,West,Office Supplies,Consumer,Notebook,25.4,4,0.1,2.56
+ORD-00442,15-03-2020,East,Furniture,Consumer,Desk,208.77,2,0.1,5.63
+ORD-00190,16-03-2020,East,Furniture,Consumer,Desk,936.35,5,0,38.29
+ORD-00928,16-03-2020,South,Furniture,Home Office,Office Chair,686.56,3,0.1,50.79
+ORD-00802,17-03-2020,North,Office Supplies,Consumer,Binder,18.91,7,0,4.96
+ORD-00307,17-03-2020,South,Technology,Consumer,Keyboard,669.06,7,0.3,48.92
+ORD-00136,20-03-2020,East,Furniture,Corporate,Table,1250.01,6,0.05,256.28
+ORD-00952,21-03-2020,South,Technology,Home Office,Router,1150.64,7,0,152.78
+ORD-01155,21-03-2020,South,Office Supplies,Corporate,Paper,14.15,1,0,1.12
+ORD-01105,23-03-2020,South,Office Supplies,Home Office,Pen Set,41.5,6,0.3,-5.19
+ORD-00226,23-03-2020,North,Office Supplies,Corporate,Notebook,24.27,4,0.05,4.59
+ORD-01186,25-03-2020,West,Furniture,Corporate,Filing Cabinet,669.06,6,0.2,100.5
+ORD-00239,26-03-2020,South,Office Supplies,Consumer,Stapler,95.57,3,0,19.46
+ORD-00333,28-03-2020,South,Technology,Consumer,Laptop,618.88,5,0,49.35
+ORD-00526,29-03-2020,East,Technology,Consumer,Router,1099.54,3,0.4,-143.21
+ORD-00400,29-03-2020,South,Office Supplies,Corporate,Pen Set,64.32,7,0,10.81
+ORD-01060,30-03-2020,North,Office Supplies,Corporate,Stapler,74.93,1,0.4,-11.24
+ORD-00088,01-04-2020,West,Furniture,Consumer,Desk,531.32,7,0,21.37
+ORD-00749,02-04-2020,South,Furniture,Consumer,Office Chair,1600,3,0.15,-1.33
+ORD-01034,03-04-2020,East,Technology,Corporate,Keyboard,465.8,7,0.15,48.28
+ORD-00447,03-04-2020,North,Furniture,Corporate,Bookshelf,308.46,7,0.05,50.38
+ORD-01014,04-04-2020,South,Furniture,Consumer,Office Chair,550.3,4,0.2,22.39
+ORD-00748,04-04-2020,South,Furniture,Home Office,Office Chair,309.66,4,0.2,4.22
+ORD-00799,05-04-2020,East,Technology,Consumer,Router,1250.57,6,0.05,249.22
+ORD-00368,06-04-2020,North,Office Supplies,Corporate,Paper,26.5,2,0.2,0.87
+ORD-00988,06-04-2020,East,Office Supplies,Consumer,Pen Set,12.13,6,0,2.46
+ORD-00309,06-04-2020,South,Office Supplies,Corporate,Stapler,43.37,3,0.2,-2.01
+ORD-01177,07-04-2020,East,Office Supplies,Corporate,Pen Set,118.17,4,0,8.32
+ORD-00338,08-04-2020,North,Technology,Home Office,Router,83.99,1,0.1,-0.7
+ORD-00968,08-04-2020,North,Office Supplies,Consumer,Paper,22.05,3,0.15,1.33
+ORD-00554,09-04-2020,North,Office Supplies,Consumer,Notebook,47.85,4,0,4.87
+ORD-00525,10-04-2020,South,Furniture,Consumer,Table,1600,2,0,149.13
+ORD-00321,13-04-2020,North,Furniture,Consumer,Table,355.48,5,0.15,20.35
+ORD-00403,13-04-2020,North,Technology,Corporate,Printer,2922.13,4,0.3,-175.88
+ORD-00595,13-04-2020,West,Office Supplies,Consumer,Stapler,121.52,3,0.3,-15.72
+ORD-00167,14-04-2020,North,Technology,Consumer,Router,250.26,4,0.2,6.17
+ORD-00607,17-04-2020,East,Office Supplies,Consumer,Paper,10.57,5,0,1.56
+ORD-00066,21-04-2020,East,Technology,Consumer,Monitor,489.9,6,0.1,82.39
+ORD-00632,23-04-2020,East,Technology,Home Office,Monitor,1335.11,3,0.05,124.34
+ORD-00646,24-04-2020,South,Office Supplies,Corporate,Pen Set,156.03,5,0.1,16.11
+ORD-01095,25-04-2020,East,Technology,Consumer,Keyboard,1086.73,4,0.2,-8.41
+ORD-00254,26-04-2020,West,Technology,Consumer,Monitor,356.1,6,0.15,5.71
+ORD-00077,27-04-2020,West,Furniture,Consumer,Table,720.24,5,0.2,5.01
+ORD-01145,28-04-2020,East,Furniture,Consumer,Bookshelf,1600,6,0,438.97
+ORD-00294,29-04-2020,North,Furniture,Consumer,Bookshelf,650.87,7,0.2,-9.78
+ORD-00738,02-05-2020,East,Office Supplies,Corporate,Paper,51.95,5,0.2,3.98
+ORD-01069,02-05-2020,North,Technology,Home Office,Laptop,554.32,5,0.15,13.03
+ORD-00487,03-05-2020,West,Technology,Corporate,Printer,534.96,3,0.05,76.59
+ORD-01030,03-05-2020,South,Technology,Home Office,Laptop,2266.56,1,0.1,191.23
+ORD-00169,03-05-2020,North,Office Supplies,Consumer,Notebook,101.17,7,0.4,-10.06
+ORD-00371,05-05-2020,South,Office Supplies,Home Office,Paper,180,3,0,19.68
+ORD-00627,09-05-2020,South,Furniture,Home Office,Bookshelf,1083.23,1,0.05,201.85
+ORD-01142,09-05-2020,North,Furniture,Corporate,Filing Cabinet,670.49,6,0,128.48
+ORD-01176,10-05-2020,East,Technology,Corporate,Router,508.47,5,0.1,50.46
+ORD-00199,10-05-2020,East,Technology,Consumer,Keyboard,1722.69,6,0.1,109.96
+ORD-01160,12-05-2020,West,Technology,Consumer,Router,1374.93,3,0.15,102.36
+ORD-00197,15-05-2020,North,Furniture,Corporate,Filing Cabinet,363.16,4,0.1,42.4
+ORD-00991,15-05-2020,North,Technology,Home Office,Keyboard,324.22,2,0.4,-18.81
+ORD-00268,21-05-2020,West,Technology,Corporate,Monitor,543.82,5,0.4,-47.45
+ORD-00139,22-05-2020,South,Furniture,Corporate,Bookshelf,188.27,7,0.3,6.36
+ORD-00979,27-05-2020,West,Furniture,Consumer,Desk,160.95,7,0.2,24.61
+ORD-00044,01-06-2020,North,Technology,Consumer,Laptop,903.48,3,0.1,66.64
+ORD-00521,06-06-2020,East,Furniture,Corporate,Bookshelf,579.26,6,0.1,-11.31
+ORD-00998,10-06-2020,North,Office Supplies,Consumer,Notebook,63.69,6,0.4,-4.38
+ORD-00765,11-06-2020,South,Office Supplies,Consumer,Stapler,36.12,4,0.05,6.46
+ORD-00194,12-06-2020,North,Furniture,Corporate,Office Chair,853.59,7,0,44.08
+ORD-00301,15-06-2020,South,Technology,Home Office,Router,1002.04,3,0.15,11.88
+ORD-00053,15-06-2020,East,Office Supplies,Corporate,Binder,34.76,2,0,2.65
+ORD-00746,16-06-2020,East,Office Supplies,Corporate,Binder,25.03,5,0.15,1.51
+ORD-01052,17-06-2020,South,Office Supplies,Corporate,Binder,37.83,3,0.3,2.12
+ORD-00063,19-06-2020,North,Technology,Consumer,Laptop,742.73,7,0,83.24
+ORD-01138,19-06-2020,North,Furniture,Home Office,Table,300.19,6,0,69.23
+ORD-00630,19-06-2020,North,Technology,Consumer,Router,545.98,7,0.05,113.31
+ORD-00201,19-06-2020,East,Technology,Corporate,Laptop,1221.79,2,0,181.17
+ORD-00628,20-06-2020,South,Office Supplies,Corporate,Stapler,41.09,3,0.1,5.83
+ORD-00393,20-06-2020,West,Technology,Home Office,Printer,1963.24,7,0,327.22
+ORD-01151,24-06-2020,East,Furniture,Consumer,Desk,614,4,0.05,31.87
+ORD-00068,25-06-2020,West,Furniture,Consumer,Desk,562.53,1,0,26.5
+ORD-00332,25-06-2020,South,Technology,Consumer,Keyboard,323.22,4,0,28.07
+ORD-00022,25-06-2020,South,Office Supplies,Corporate,Binder,96.43,6,0.15,5.43
+ORD-00909,26-06-2020,North,Furniture,Corporate,Filing Cabinet,200.59,2,0.15,22.44
+ORD-01044,27-06-2020,North,Furniture,Home Office,Desk,596.96,3,0.2,43.1
+ORD-00374,29-06-2020,West,Furniture,Consumer,Office Chair,723.03,2,0.1,21.46
+ORD-00576,29-06-2020,West,Furniture,Consumer,Office Chair,174.53,6,0.05,12.83
+ORD-00498,30-06-2020,West,Furniture,Corporate,Office Chair,159.78,4,0,39.23
+ORD-00913,03-07-2020,East,Furniture,Home Office,Filing Cabinet,408.72,2,0.05,75.66
+ORD-00770,03-07-2020,South,Technology,Corporate,Router,1261.14,6,0.1,8.82
+ORD-00634,08-07-2020,East,Office Supplies,Consumer,Pen Set,38.26,4,0.05,1.01
+ORD-00379,09-07-2020,East,Furniture,Consumer,Office Chair,1240.77,1,0.05,202.2
+ORD-00188,10-07-2020,South,Office Supplies,Home Office,Binder,28.07,6,0.05,5.56
+ORD-01017,14-07-2020,North,Furniture,Consumer,Office Chair,1133.06,6,0.3,81.03
+ORD-00758,14-07-2020,South,Furniture,Consumer,Office Chair,1088.01,2,0,243
+ORD-01159,15-07-2020,West,Furniture,Consumer,Table,195.81,3,0.15,-8.01
+ORD-00614,16-07-2020,South,Office Supplies,Home Office,Notebook,24.56,7,0.05,1.73
+ORD-01066,20-07-2020,West,Furniture,Corporate,Office Chair,324.05,2,0,61.6
+ORD-00094,20-07-2020,South,Furniture,Home Office,Office Chair,360.47,5,0.05,10.68
+ORD-00809,25-07-2020,West,Office Supplies,Home Office,Pen Set,134.24,6,0.1,0.81
+ORD-01173,25-07-2020,East,Furniture,Home Office,Table,1009.16,6,0.3,15.67
+ORD-01094,27-07-2020,East,Office Supplies,Consumer,Pen Set,39.15,4,0,8.66
+ORD-00552,29-07-2020,West,Technology,Corporate,Keyboard,573.81,1,0.4,19.31
+ORD-00440,03-08-2020,North,Office Supplies,Corporate,Pen Set,84.92,3,0.2,7.98
+ORD-01168,05-08-2020,North,Furniture,Consumer,Bookshelf,143.77,2,0,30.53
+ORD-00957,08-08-2020,West,Technology,Home Office,Router,1308.74,1,0.05,302.47
+ORD-00027,10-08-2020,West,Office Supplies,Consumer,Paper,24.9,7,0.2,0.1
+ORD-00942,13-08-2020,North,Technology,Consumer,Monitor,1805.33,7,0,261.67
+ORD-00585,13-08-2020,North,Furniture,Home Office,Filing Cabinet,1125.07,6,0.15,24.37
+ORD-00164,16-08-2020,North,Furniture,Corporate,Table,460.66,4,0.15,45.57
+ORD-00687,17-08-2020,South,Technology,Consumer,Keyboard,1285.8,7,0,221.48
+ORD-01131,17-08-2020,West,Office Supplies,Corporate,Paper,104.1,6,0,26.59
+ORD-00144,19-08-2020,North,Furniture,Consumer,Filing Cabinet,626.1,5,0.1,50.09
+ORD-00962,20-08-2020,East,Technology,Consumer,Printer,879.28,3,0.05,31.33
+ORD-00163,20-08-2020,North,Office Supplies,Consumer,Stapler,69.34,4,0.1,12.26
+ORD-00373,22-08-2020,North,Office Supplies,Home Office,Stapler,39.68,5,0.05,0.97
+ORD-00065,23-08-2020,South,Office Supplies,Consumer,Binder,59.03,7,0.2,2
+ORD-00907,24-08-2020,East,Technology,Corporate,Laptop,1861.14,1,0.05,317.83
+ORD-00960,24-08-2020,West,Office Supplies,Consumer,Binder,43.9,1,0,2.59
+ORD-00496,25-08-2020,South,Furniture,Corporate,Bookshelf,364.3,5,0,69.04
+ORD-01043,29-08-2020,South,Office Supplies,Consumer,Paper,35.39,2,0.1,1.9
+ORD-00248,30-08-2020,East,Office Supplies,Corporate,Stapler,76.16,1,0.4,-12.63
+ORD-01191,30-08-2020,West,Technology,Consumer,Laptop,1164.5,5,0.05,157.77
+ORD-00572,31-08-2020,East,Office Supplies,Consumer,Binder,112.36,2,0.2,9.16
+ORD-00425,01-09-2020,East,Technology,Consumer,Router,893.69,1,0.1,43.48
+ORD-00624,01-09-2020,East,Furniture,Home Office,Filing Cabinet,414.98,5,0.1,15.8
+ORD-00165,02-09-2020,West,Technology,Corporate,Printer,1282.65,6,0,53.6
+ORD-01079,02-09-2020,West,Office Supplies,Consumer,Binder,17.2,2,0.15,1.71
+ORD-00275,02-09-2020,East,Office Supplies,Corporate,Stapler,45.48,4,0.05,3.9
+ORD-00972,03-09-2020,East,Technology,Consumer,Router,912.81,5,0.1,71.1
+ORD-00929,03-09-2020,North,Office Supplies,Consumer,Binder,68.89,2,0,15.55
+ORD-00732,03-09-2020,South,Office Supplies,Home Office,Pen Set,34.26,1,0.15,-0.28
+ORD-00464,04-09-2020,East,Furniture,Consumer,Table,477.64,7,0.3,-55.01
+ORD-01185,06-09-2020,North,Furniture,Home Office,Bookshelf,349.47,1,0.05,51.9
+ORD-00777,11-09-2020,East,Office Supplies,Corporate,Stapler,22.78,3,0.05,1.5
+ORD-01059,12-09-2020,South,Technology,Consumer,Printer,329.7,1,0,77.75
+ORD-00500,14-09-2020,North,Technology,Home Office,Printer,772.78,3,0.05,81.15
+ORD-00954,17-09-2020,South,Furniture,Corporate,Bookshelf,1277.88,3,0.4,-154.33
+ORD-00547,19-09-2020,East,Technology,Consumer,Keyboard,754.35,3,0.1,40.36
+ORD-01153,21-09-2020,West,Furniture,Consumer,Table,129.36,2,0,6.31
+ORD-00994,22-09-2020,South,Technology,Consumer,Printer,502.95,6,0,136.28
+ORD-00795,22-09-2020,West,Furniture,Corporate,Desk,969.77,7,0,267.09
+ORD-00238,23-09-2020,West,Furniture,Consumer,Bookshelf,165.2,1,0.1,15.01
+ORD-00473,23-09-2020,South,Technology,Corporate,Printer,701.89,3,0.05,4.94
+ORD-00005,24-09-2020,West,Office Supplies,Consumer,Notebook,75.56,3,0.05,4.38
+ORD-01100,25-09-2020,East,Office Supplies,Home Office,Notebook,56.94,1,0.15,-0.18
+ORD-00621,25-09-2020,North,Furniture,Corporate,Table,330.6,6,0.05,79.04
+ORD-00435,25-09-2020,South,Technology,Consumer,Monitor,775.17,7,0,142.84
+ORD-00633,25-09-2020,North,Office Supplies,Corporate,Notebook,27.38,4,0.2,2.35
+ORD-00407,25-09-2020,West,Technology,Consumer,Monitor,1473.5,2,0.2,-10.81
+ORD-00155,26-09-2020,East,Technology,Consumer,Router,296.95,6,0.3,26.95
+ORD-00354,27-09-2020,North,Technology,Consumer,Monitor,752.85,3,0,150.43
+ORD-00091,27-09-2020,South,Furniture,Home Office,Filing Cabinet,76.38,6,0.3,-6.99
+ORD-01039,29-09-2020,North,Office Supplies,Consumer,Notebook,34.87,4,0.1,4.44
+ORD-00082,30-09-2020,North,Office Supplies,Consumer,Binder,78.06,1,0.2,-0.82
+ORD-00140,30-09-2020,South,Furniture,Consumer,Office Chair,253.19,7,0.2,19.46
+ORD-00756,01-10-2020,North,Office Supplies,Consumer,Stapler,59.42,6,0.15,3.58
+ORD-00004,03-10-2020,East,Office Supplies,Corporate,Stapler,28.86,1,0,7.91
+ORD-00298,03-10-2020,North,Office Supplies,Consumer,Binder,180,5,0.2,-12.93
+ORD-00121,04-10-2020,East,Office Supplies,Consumer,Paper,40.96,6,0.1,4.82
+ORD-00285,06-10-2020,North,Office Supplies,Consumer,Paper,68.23,2,0,9.62
+ORD-00800,08-10-2020,South,Technology,Consumer,Monitor,1395.93,2,0,289.72
+ORD-00935,08-10-2020,North,Furniture,Consumer,Filing Cabinet,362.52,3,0.2,-9.84
+ORD-00030,09-10-2020,West,Office Supplies,Consumer,Paper,45.69,6,0.2,0.96
+ORD-00689,12-10-2020,South,Furniture,Corporate,Desk,302.99,4,0.15,12.55
+ORD-00186,13-10-2020,South,Technology,Consumer,Printer,337.06,3,0.2,27.98
+ORD-00047,13-10-2020,North,Office Supplies,Consumer,Pen Set,67.28,1,0.1,6.81
+ORD-00923,14-10-2020,West,Office Supplies,Consumer,Notebook,30.43,3,0,5.59
+ORD-00869,14-10-2020,East,Office Supplies,Corporate,Binder,46.12,6,0.2,-0.77
+ORD-00219,15-10-2020,East,Office Supplies,Consumer,Pen Set,177.38,3,0,30.68
+ORD-00267,15-10-2020,West,Office Supplies,Consumer,Binder,47.44,1,0.1,5.61
+ORD-01184,16-10-2020,North,Office Supplies,Consumer,Paper,169.59,3,0.2,-2.37
+ORD-01092,16-10-2020,West,Technology,Corporate,Printer,1177.64,7,0.05,146.56
+ORD-00883,17-10-2020,East,Furniture,Corporate,Filing Cabinet,538.01,4,0,62.76
+ORD-00214,18-10-2020,East,Office Supplies,Corporate,Binder,19.92,6,0.05,3.73
+ORD-01057,18-10-2020,North,Office Supplies,Consumer,Binder,67.56,6,0.05,6.38
+ORD-00031,20-10-2020,West,Office Supplies,Corporate,Notebook,39.07,5,0.3,-1.73
+ORD-00020,20-10-2020,North,Office Supplies,Consumer,Paper,12.34,7,0.15,0.64
+ORD-00833,24-10-2020,North,Technology,Consumer,Keyboard,1183.1,1,0.1,96
+ORD-00792,25-10-2020,West,Technology,Consumer,Monitor,606.31,4,0.3,-15.14
+ORD-00506,25-10-2020,West,Office Supplies,Corporate,Stapler,13.1,1,0,1.38
+ORD-00537,27-10-2020,South,Technology,Consumer,Printer,316.08,1,0.2,19.71
+ORD-00222,27-10-2020,East,Furniture,Corporate,Table,717.71,2,0.05,84.26
+ORD-00871,28-10-2020,West,Office Supplies,Consumer,Pen Set,84.55,1,0.1,-1.84
+ORD-00205,30-10-2020,North,Furniture,Home Office,Office Chair,450.58,3,0,104.56
+ORD-00798,31-10-2020,West,Office Supplies,Corporate,Pen Set,98.14,2,0,23.99
+ORD-00916,31-10-2020,South,Furniture,Consumer,Office Chair,365.75,6,0.2,31.96
+ORD-00905,01-11-2020,West,Technology,Consumer,Printer,2024.44,4,0.2,281.04
+ORD-00114,01-11-2020,West,Office Supplies,Corporate,Notebook,51.11,5,0.1,0.71
+ORD-00647,03-11-2020,East,Furniture,Consumer,Table,593.43,4,0.2,-26.7
+ORD-00335,03-11-2020,West,Office Supplies,Consumer,Stapler,65.23,4,0.3,2.94
+ORD-00176,05-11-2020,West,Furniture,Consumer,Office Chair,661.2,3,0.3,-45.19
+ORD-00939,05-11-2020,West,Technology,Consumer,Keyboard,531.01,5,0,65.14
+ORD-00612,07-11-2020,West,Technology,Consumer,Keyboard,1723.04,4,0.15,18.67
+ORD-00231,07-11-2020,East,Furniture,Consumer,Desk,309.44,5,0.2,33.67
+ORD-00073,07-11-2020,West,Technology,Corporate,Laptop,529.61,1,0.15,82.36
+ORD-00485,07-11-2020,West,Furniture,Corporate,Table,249.54,6,0,14.29
+ORD-00710,11-11-2020,West,Office Supplies,Corporate,Notebook,14.56,6,0.3,0.37
+ORD-01075,12-11-2020,West,Furniture,Consumer,Bookshelf,421.25,2,0.4,-72.87
+ORD-00054,12-11-2020,North,Technology,Corporate,Router,522.56,7,0,134.48
+ORD-00474,13-11-2020,West,Technology,Consumer,Printer,135.53,3,0.05,23.88
+ORD-00277,13-11-2020,South,Technology,Consumer,Printer,1763.18,3,0.2,182.31
+ORD-01102,16-11-2020,West,Technology,Corporate,Router,529.8,6,0.2,20.75
+ORD-00070,17-11-2020,South,Technology,Consumer,Monitor,396.72,4,0,80.93
+ORD-00367,17-11-2020,West,Technology,Corporate,Monitor,692.98,6,0,71.99
+ORD-00124,19-11-2020,West,Office Supplies,Consumer,Stapler,55.36,4,0.15,3.36
+ORD-00109,19-11-2020,South,Technology,Consumer,Keyboard,393.36,5,0.2,-1.74
+ORD-00290,22-11-2020,East,Office Supplies,Consumer,Stapler,27.54,6,0,6.04
+ORD-00974,23-11-2020,West,Furniture,Consumer,Bookshelf,396.52,2,0.4,-41.39
+ORD-00944,23-11-2020,North,Technology,Corporate,Keyboard,1287.13,7,0.1,47.4
+ORD-00519,25-11-2020,South,Office Supplies,Corporate,Paper,31.62,6,0,6.08
+ORD-00076,26-11-2020,South,Technology,Home Office,Laptop,1370.36,5,0.15,147.89
+ORD-00709,26-11-2020,North,Office Supplies,Consumer,Pen Set,111.42,1,0.4,3.81
+ORD-00973,28-11-2020,East,Technology,Corporate,Monitor,735.04,7,0,135.24
+ORD-00622,29-11-2020,North,Furniture,Consumer,Bookshelf,329.6,5,0,83.24
+ORD-00785,29-11-2020,West,Furniture,Corporate,Office Chair,340.36,7,0.1,34.92
+ORD-01101,01-12-2020,West,Office Supplies,Consumer,Stapler,7.39,2,0.1,0.54
+ORD-00768,01-12-2020,North,Furniture,Consumer,Filing Cabinet,423.31,4,0,29.89
+ORD-00644,03-12-2020,North,Office Supplies,Consumer,Binder,48.75,6,0.15,1.57
+ORD-00276,05-12-2020,West,Office Supplies,Corporate,Binder,145.77,4,0.1,8.4
+ORD-01146,06-12-2020,East,Office Supplies,Consumer,Pen Set,42.63,1,0.15,0.2
+ORD-00282,12-12-2020,East,Furniture,Consumer,Desk,444.75,7,0.1,75.27
+ORD-01031,13-12-2020,South,Furniture,Consumer,Bookshelf,801.73,1,0.1,136.87
+ORD-00444,14-12-2020,East,Furniture,Consumer,Desk,407.22,7,0.2,23.56
+ORD-00729,14-12-2020,South,Technology,Corporate,Laptop,673.96,7,0.15,96.62
+ORD-00651,15-12-2020,North,Office Supplies,Consumer,Paper,59.86,1,0.05,6.25
+ORD-01116,17-12-2020,West,Furniture,Consumer,Filing Cabinet,612.65,3,0,28.43
+ORD-00284,17-12-2020,South,Furniture,Consumer,Table,384.5,7,0.2,51.63
+ORD-00235,20-12-2020,East,Furniture,Consumer,Desk,1111.97,2,0.2,-31.84
+ORD-00718,20-12-2020,North,Furniture,Corporate,Table,545.02,5,0.05,80.21
+ORD-00563,21-12-2020,West,Office Supplies,Home Office,Notebook,180,4,0.15,-4.48
+ORD-01120,21-12-2020,West,Technology,Consumer,Router,1459.99,1,0,118.11
+ORD-01018,22-12-2020,East,Office Supplies,Consumer,Notebook,61.12,1,0.2,2.08
+ORD-00252,22-12-2020,North,Furniture,Corporate,Table,738.04,6,0,172.96
+ORD-00203,24-12-2020,West,Technology,Home Office,Monitor,1072.13,3,0,69.23
+ORD-00185,25-12-2020,West,Office Supplies,Consumer,Binder,15.89,6,0.4,-0.71
+ORD-00183,27-12-2020,South,Technology,Consumer,Laptop,616.02,7,0.1,84.2
+ORD-00055,28-12-2020,West,Technology,Corporate,Laptop,704.29,1,0.1,93.85
+ORD-01162,29-12-2020,North,Technology,Consumer,Keyboard,255.9,5,0.1,49.15
+ORD-00453,30-12-2020,South,Office Supplies,Consumer,Binder,87.75,1,0.3,-6.86
+ORD-00405,30-12-2020,East,Office Supplies,Home Office,Paper,151,4,0.15,5.69
+ORD-00406,01-01-2021,South,Office Supplies,Corporate,Notebook,33.19,1,0,8.8
+ORD-00021,01-01-2021,West,Technology,Consumer,Monitor,3000,3,0,210.45
+ORD-00180,02-01-2021,West,Furniture,Consumer,Table,499.72,7,0.2,31.82
+ORD-01053,03-01-2021,South,Technology,Corporate,Laptop,688.5,6,0,188.97
+ORD-01091,04-01-2021,West,Furniture,Consumer,Office Chair,1453.4,1,0.1,33.43
+ORD-01008,05-01-2021,South,Technology,Consumer,Router,569.83,3,0,126.3
+ORD-00667,05-01-2021,North,Technology,Consumer,Monitor,1203.34,1,0.05,243.88
+ORD-00629,07-01-2021,West,Office Supplies,Corporate,Notebook,68.81,3,0,5.55
+ORD-00876,07-01-2021,East,Office Supplies,Consumer,Pen Set,34.07,7,0.2,0.93
+ORD-01152,07-01-2021,North,Technology,Corporate,Monitor,1404.34,1,0,182.03
+ORD-00159,07-01-2021,North,Technology,Home Office,Monitor,1415.76,7,0.15,5.32
+ORD-00556,07-01-2021,North,Technology,Corporate,Keyboard,1649.56,4,0.2,183.47
+ORD-00115,08-01-2021,West,Furniture,Consumer,Office Chair,238.07,4,0.05,40.59
+ORD-00420,09-01-2021,South,Furniture,Home Office,Bookshelf,290.91,1,0.1,42.65
+ORD-00445,12-01-2021,North,Office Supplies,Home Office,Binder,67.06,5,0.2,1.44
+ORD-01051,12-01-2021,South,Office Supplies,Home Office,Stapler,45.34,7,0.1,8.25
+ORD-00940,12-01-2021,South,Office Supplies,Consumer,Stapler,31.79,2,0.4,-2.05
+ORD-00897,14-01-2021,West,Technology,Consumer,Laptop,370.17,4,0.2,47.77
+ORD-00017,19-01-2021,East,Technology,Home Office,Laptop,3000,6,0.3,-385.7
+ORD-01000,19-01-2021,South,Technology,Consumer,Monitor,591.91,2,0,136.28
+ORD-00608,21-01-2021,South,Furniture,Consumer,Office Chair,977.13,3,0.3,32.32
+ORD-00344,22-01-2021,South,Technology,Consumer,Router,1881.79,6,0.2,-166.54
+ORD-00549,23-01-2021,South,Furniture,Consumer,Office Chair,344.73,5,0.1,42.88
+ORD-00803,23-01-2021,West,Office Supplies,Consumer,Pen Set,76.03,6,0,20.52
+ORD-01165,25-01-2021,North,Furniture,Corporate,Bookshelf,405.64,1,0.2,-18.66
+ORD-00717,26-01-2021,East,Furniture,Corporate,Desk,372.79,5,0.3,-16.7
+ORD-01015,28-01-2021,West,Furniture,Corporate,Office Chair,200.78,4,0.1,31.42
+ORD-00366,28-01-2021,South,Furniture,Consumer,Bookshelf,1306.17,6,0.1,-23.32
+ORD-01010,30-01-2021,South,Furniture,Corporate,Filing Cabinet,799.13,7,0.3,56.2
+ORD-00701,30-01-2021,North,Furniture,Home Office,Desk,188.72,3,0.15,-1.73
+ORD-00296,30-01-2021,West,Office Supplies,Home Office,Notebook,66.94,5,0.2,7.64
+ORD-00449,31-01-2021,West,Office Supplies,Consumer,Stapler,129.06,3,0.05,17.49
+ORD-00893,02-02-2021,East,Technology,Consumer,Monitor,813.63,4,0,39.44
+ORD-00712,02-02-2021,West,Office Supplies,Corporate,Paper,35.39,3,0,4.63
+ORD-00679,03-02-2021,West,Office Supplies,Consumer,Stapler,29.13,4,0.15,4.51
+ORD-00578,04-02-2021,South,Office Supplies,Consumer,Notebook,78.88,4,0.3,-2.01
+ORD-01074,06-02-2021,North,Furniture,Consumer,Table,788.46,2,0.05,38.19
+ORD-01195,07-02-2021,West,Office Supplies,Consumer,Paper,42.74,4,0,7.51
+ORD-00011,08-02-2021,East,Furniture,Consumer,Office Chair,255.06,2,0,42.69
+ORD-00997,08-02-2021,North,Office Supplies,Consumer,Notebook,22.48,1,0.2,2.05
+ORD-00995,12-02-2021,West,Technology,Consumer,Laptop,131.7,1,0.2,9.84
+ORD-00507,14-02-2021,North,Office Supplies,Consumer,Paper,36.66,4,0,8.49
+ORD-00488,14-02-2021,West,Technology,Corporate,Printer,1485.09,2,0.05,336.21
+ORD-01164,15-02-2021,North,Office Supplies,Consumer,Notebook,26.85,5,0.05,4.67
+ORD-01147,15-02-2021,East,Office Supplies,Consumer,Notebook,87.3,5,0.4,-10.75
+ORD-00747,16-02-2021,South,Technology,Consumer,Router,1103.82,3,0,112.88
+ORD-00351,17-02-2021,East,Office Supplies,Consumer,Paper,40.72,7,0.05,7.37
+ORD-00656,17-02-2021,West,Office Supplies,Consumer,Stapler,46.03,4,0,6.74
+ORD-00648,21-02-2021,North,Office Supplies,Consumer,Paper,28.74,2,0,7.4
+ORD-00606,22-02-2021,North,Furniture,Consumer,Table,508.84,7,0.1,45.09
+ORD-00561,22-02-2021,North,Technology,Corporate,Laptop,1713.1,5,0.1,229.96
+ORD-00931,24-02-2021,South,Furniture,Corporate,Filing Cabinet,1172.53,2,0.15,-28.96
+ORD-00877,27-02-2021,South,Office Supplies,Consumer,Stapler,52.26,2,0.15,0.55
+ORD-01140,27-02-2021,West,Furniture,Corporate,Desk,626.01,1,0.05,117.12
+ORD-00539,28-02-2021,North,Office Supplies,Consumer,Stapler,121.71,1,0.3,-7.49
+ORD-00927,01-03-2021,South,Technology,Corporate,Monitor,353.92,6,0.2,35.51
+ORD-00289,03-03-2021,North,Technology,Consumer,Printer,1944.95,6,0.05,173.62
+ORD-00305,04-03-2021,West,Office Supplies,Corporate,Stapler,41.15,1,0.3,-5.53
+ORD-00917,04-03-2021,North,Office Supplies,Consumer,Binder,98.96,3,0.15,13.49
+ORD-00789,06-03-2021,West,Office Supplies,Consumer,Pen Set,129.76,2,0.4,-8.21
+ORD-00807,07-03-2021,West,Office Supplies,Corporate,Paper,52.73,1,0.05,1.5
+ORD-00295,07-03-2021,West,Technology,Consumer,Laptop,1462.86,7,0.15,129.86
+ORD-00029,07-03-2021,East,Technology,Corporate,Monitor,371.53,1,0.2,39.15
+ORD-00057,09-03-2021,West,Furniture,Corporate,Desk,323.66,5,0.2,-7.78
+ORD-00331,09-03-2021,South,Furniture,Home Office,Table,485.49,3,0.2,44.34
+ORD-00229,10-03-2021,West,Office Supplies,Corporate,Stapler,112.11,1,0,29.06
+ORD-00983,10-03-2021,South,Office Supplies,Corporate,Stapler,18.5,1,0,3.93
+ORD-00879,12-03-2021,South,Technology,Consumer,Keyboard,1178.94,2,0,239.43
+ORD-00992,13-03-2021,North,Furniture,Consumer,Table,457.27,4,0.1,25.51
+ORD-00762,18-03-2021,South,Office Supplies,Consumer,Notebook,40.13,4,0.2,1.21
+ORD-00655,18-03-2021,North,Office Supplies,Consumer,Pen Set,26.66,7,0.1,4.21
+ORD-00132,19-03-2021,North,Office Supplies,Home Office,Pen Set,44.19,2,0.2,4.81
+ORD-00308,20-03-2021,North,Technology,Consumer,Router,491.02,7,0.4,37.65
+ORD-00330,21-03-2021,East,Furniture,Consumer,Bookshelf,598.17,5,0.1,25.99
+ORD-00034,21-03-2021,South,Furniture,Consumer,Office Chair,284.44,4,0.1,20.48
+ORD-00755,21-03-2021,West,Furniture,Consumer,Filing Cabinet,181.29,5,0.1,35.79
+ORD-00456,22-03-2021,East,Office Supplies,Corporate,Paper,16.23,2,0.3,-0.9
+ORD-00113,22-03-2021,West,Technology,Corporate,Printer,660.39,1,0,138.85
+ORD-01129,23-03-2021,North,Office Supplies,Corporate,Notebook,133.21,5,0.15,7.91
+ORD-01084,23-03-2021,South,Office Supplies,Consumer,Stapler,35.52,4,0.2,3.95
+ORD-00158,24-03-2021,West,Furniture,Consumer,Desk,494.72,4,0.15,18.92
+ORD-01003,26-03-2021,East,Furniture,Home Office,Desk,450.39,7,0.15,33.98
+ORD-00134,28-03-2021,South,Technology,Consumer,Keyboard,304.06,4,0.15,22.05
+ORD-00079,04-04-2021,North,Office Supplies,Corporate,Pen Set,61.4,3,0.4,-1.61
+ORD-00706,05-04-2021,West,Furniture,Consumer,Filing Cabinet,349.59,2,0.2,-2.9
+ORD-00126,05-04-2021,North,Furniture,Consumer,Table,247.87,1,0.2,-4.61
+ORD-01029,05-04-2021,North,Technology,Consumer,Printer,1771.04,4,0,495.36
+ORD-00131,06-04-2021,South,Office Supplies,Consumer,Stapler,78.89,5,0,8.43
+ORD-00980,06-04-2021,West,Furniture,Corporate,Desk,637.39,3,0.15,-16.86
+ORD-01189,07-04-2021,West,Furniture,Consumer,Table,110.01,3,0,5.7
+ORD-00437,08-04-2021,South,Furniture,Consumer,Office Chair,920.64,1,0.1,23.44
+ORD-00116,10-04-2021,North,Furniture,Corporate,Filing Cabinet,1600,7,0.15,228.27
+ORD-00570,14-04-2021,North,Office Supplies,Consumer,Stapler,18.94,1,0.15,0.53
+ORD-00288,15-04-2021,North,Office Supplies,Consumer,Notebook,17.08,6,0.1,0.27
+ORD-00708,16-04-2021,East,Technology,Corporate,Monitor,1033.69,6,0.05,178.47
+ORD-00978,16-04-2021,West,Office Supplies,Consumer,Stapler,89.03,7,0.2,2.01
+ORD-00922,16-04-2021,East,Technology,Home Office,Keyboard,1913.52,4,0.2,-70.91
+ORD-00129,19-04-2021,South,Furniture,Corporate,Table,543.44,1,0,122.87
+ORD-00535,23-04-2021,West,Office Supplies,Corporate,Notebook,18.76,2,0,4.92
+ORD-00930,24-04-2021,South,Technology,Home Office,Router,589.69,7,0.15,3.51
+ORD-00597,26-04-2021,North,Furniture,Home Office,Table,1160.14,7,0.1,152.71
+ORD-00228,26-04-2021,North,Office Supplies,Consumer,Paper,101.21,5,0.05,2.79
+ORD-00266,28-04-2021,West,Technology,Consumer,Keyboard,325.76,3,0.05,51.47
+ORD-00677,28-04-2021,North,Furniture,Consumer,Office Chair,505.77,1,0.05,108.81
+ORD-00424,29-04-2021,East,Furniture,Consumer,Desk,762.39,4,0,161.1
+ORD-01161,01-05-2021,South,Technology,Corporate,Printer,892.64,2,0.15,103.51
+ORD-00242,03-05-2021,West,Technology,Corporate,Laptop,416.64,5,0.15,40.61
+ORD-01118,06-05-2021,East,Technology,Home Office,Monitor,253.8,2,0,65.55
+ORD-00985,07-05-2021,East,Furniture,Consumer,Filing Cabinet,419.82,2,0.1,80.92
+ORD-01156,07-05-2021,East,Office Supplies,Consumer,Stapler,158.4,7,0.2,-3.53
+ORD-00260,08-05-2021,East,Furniture,Consumer,Table,788.44,4,0.2,36.61
+ORD-00966,09-05-2021,South,Technology,Consumer,Router,696.98,2,0,167.53
+ORD-00786,09-05-2021,North,Office Supplies,Home Office,Stapler,40.88,2,0.4,1.26
+ORD-00981,11-05-2021,West,Furniture,Consumer,Bookshelf,655.43,1,0,135.61
+ORD-00698,12-05-2021,North,Furniture,Consumer,Bookshelf,599.35,6,0,63.34
+ORD-00548,13-05-2021,West,Technology,Home Office,Router,244.94,2,0.05,13.49
+ORD-00270,13-05-2021,North,Office Supplies,Consumer,Binder,41.41,2,0.05,3.68
+ORD-00915,14-05-2021,West,Technology,Consumer,Monitor,702.35,7,0,63.91
+ORD-00688,17-05-2021,South,Technology,Home Office,Keyboard,1706.58,7,0.3,-116.81
+ORD-00520,18-05-2021,West,Technology,Corporate,Router,261.58,1,0.15,42.37
+ORD-00468,20-05-2021,East,Office Supplies,Consumer,Pen Set,46.2,5,0.1,4.01
+ORD-00455,22-05-2021,South,Technology,Home Office,Router,899.75,3,0,131.43
+ORD-00665,22-05-2021,East,Furniture,Consumer,Bookshelf,305.01,4,0,20.43
+ORD-01188,24-05-2021,East,Office Supplies,Consumer,Notebook,27.48,3,0.2,-0.44
+ORD-00531,24-05-2021,West,Office Supplies,Consumer,Pen Set,132.88,1,0.1,0.91
+ORD-00394,25-05-2021,North,Furniture,Consumer,Office Chair,626.56,5,0.15,83.36
+ORD-00720,26-05-2021,West,Furniture,Consumer,Desk,321.7,7,0.05,79.97
+ORD-01048,27-05-2021,West,Furniture,Consumer,Office Chair,241.15,7,0,14.42
+ORD-00967,28-05-2021,North,Office Supplies,Consumer,Paper,62.83,4,0.2,-1.56
+ORD-00137,30-05-2021,North,Office Supplies,Home Office,Stapler,17.56,1,0.05,4.41
+ORD-00494,31-05-2021,South,Furniture,Corporate,Bookshelf,879.37,4,0.1,-10.08
+ORD-00625,01-06-2021,North,Technology,Corporate,Monitor,1273.2,3,0.1,86.51
+ORD-00490,04-06-2021,South,Furniture,Consumer,Filing Cabinet,992.27,7,0.05,88.95
+ORD-00850,04-06-2021,North,Technology,Consumer,Monitor,1037.95,3,0.2,55.05
+ORD-00193,06-06-2021,South,Office Supplies,Corporate,Notebook,113.47,2,0.05,20.11
+ORD-01181,07-06-2021,North,Office Supplies,Corporate,Binder,44.77,3,0.05,2.14
+ORD-00956,11-06-2021,West,Technology,Corporate,Printer,1692.14,7,0.15,-33.36
+ORD-00896,12-06-2021,East,Furniture,Corporate,Office Chair,742.62,5,0,36.02
+ORD-00269,13-06-2021,North,Furniture,Home Office,Desk,820.41,7,0,101.78
+ORD-00767,14-06-2021,North,Furniture,Consumer,Filing Cabinet,197.98,4,0.15,2.93
+ORD-01135,15-06-2021,West,Office Supplies,Consumer,Stapler,113.26,5,0.3,-3.81
+ORD-00323,16-06-2021,East,Furniture,Corporate,Table,230.64,4,0,29.5
+ORD-00672,16-06-2021,South,Technology,Corporate,Laptop,777.39,4,0.2,50.13
+ORD-00953,17-06-2021,South,Technology,Home Office,Laptop,1023.88,6,0.05,107.13
+ORD-00601,19-06-2021,East,Office Supplies,Consumer,Stapler,50.97,4,0,2.37
+ORD-00900,19-06-2021,East,Technology,Consumer,Router,1001.38,7,0.05,48.59
+ORD-00987,19-06-2021,South,Office Supplies,Consumer,Paper,86.46,7,0.1,6.42
+ORD-00702,19-06-2021,East,Office Supplies,Consumer,Pen Set,31.75,2,0,7.54
+ORD-01200,25-06-2021,East,Furniture,Consumer,Desk,789.35,4,0.1,63.58
+ORD-00675,27-06-2021,North,Office Supplies,Corporate,Stapler,78.71,4,0.1,7.92
+ORD-00343,27-06-2021,North,Technology,Consumer,Keyboard,742.51,1,0.05,113.02
+ORD-00825,29-06-2021,South,Office Supplies,Corporate,Notebook,62.05,1,0.3,0.45
+ORD-00996,03-07-2021,East,Office Supplies,Consumer,Stapler,16,2,0.3,0.22
+ORD-00240,05-07-2021,East,Technology,Consumer,Laptop,834.26,6,0.1,131.46
+ORD-00599,06-07-2021,South,Furniture,Home Office,Filing Cabinet,200,4,0,41.16
+ORD-00245,07-07-2021,North,Technology,Consumer,Router,454.96,5,0.15,21.38
+ORD-01171,07-07-2021,East,Office Supplies,Home Office,Notebook,62.56,6,0,12.02
+ORD-00192,09-07-2021,South,Office Supplies,Consumer,Paper,46.67,7,0.15,6.02
+ORD-00085,09-07-2021,East,Office Supplies,Corporate,Notebook,38.54,4,0.15,5.97
+ORD-00880,09-07-2021,South,Office Supplies,Consumer,Pen Set,61.23,6,0.3,-4.88
+ORD-01172,10-07-2021,West,Office Supplies,Corporate,Notebook,49.02,6,0.4,-3.81
+ORD-00040,11-07-2021,West,Technology,Corporate,Laptop,808.35,3,0.2,63.07
+ORD-01111,12-07-2021,West,Technology,Consumer,Router,340.63,5,0,23.5
+ORD-00658,13-07-2021,West,Furniture,Consumer,Bookshelf,1084.41,5,0,225.11
+ORD-01196,14-07-2021,South,Office Supplies,Consumer,Stapler,102.95,1,0,5.59
+ORD-00475,15-07-2021,West,Technology,Corporate,Router,368.52,7,0.05,28.64
+ORD-00458,15-07-2021,North,Technology,Home Office,Printer,405.81,7,0.2,1.77
+ORD-00341,16-07-2021,South,Technology,Consumer,Printer,3000,4,0.05,224.54
+ORD-00958,16-07-2021,South,Office Supplies,Home Office,Pen Set,28.57,1,0.15,4.29
+ORD-00743,16-07-2021,South,Office Supplies,Home Office,Pen Set,81.02,6,0,15.35
+ORD-00130,16-07-2021,East,Office Supplies,Home Office,Binder,10.84,1,0,0.66
+ORD-00673,18-07-2021,South,Technology,Consumer,Router,867.91,5,0.15,59.52
+ORD-00920,18-07-2021,North,Office Supplies,Consumer,Stapler,47.04,1,0.3,-6.13
+ORD-00099,19-07-2021,East,Furniture,Consumer,Bookshelf,484.66,2,0.1,67.64
+ORD-00782,19-07-2021,North,Technology,Home Office,Monitor,1268.9,6,0.1,169.57
+ORD-01128,20-07-2021,West,Office Supplies,Consumer,Binder,20.13,2,0.2,-0.12
+ORD-00616,23-07-2021,East,Furniture,Corporate,Table,652.96,3,0.1,77.66
+ORD-01068,25-07-2021,North,Office Supplies,Corporate,Stapler,23.86,1,0.1,4.03
+ORD-00600,27-07-2021,East,Office Supplies,Consumer,Notebook,50.51,2,0,4.42
+ORD-00569,27-07-2021,West,Office Supplies,Home Office,Pen Set,23.8,3,0.2,1.07
+ORD-00026,29-07-2021,South,Furniture,Consumer,Filing Cabinet,1563,3,0.3,-221.58
+ORD-00984,04-08-2021,South,Office Supplies,Consumer,Pen Set,16.01,1,0,1.97
+ORD-01130,06-08-2021,South,Office Supplies,Home Office,Stapler,180,2,0.2,-14.91
+ORD-00934,06-08-2021,East,Office Supplies,Consumer,Pen Set,19.84,4,0.05,1.92
+ORD-00244,07-08-2021,South,Technology,Consumer,Laptop,475.89,1,0.3,-24.66
+ORD-00824,07-08-2021,South,Technology,Consumer,Router,1455.85,4,0.1,211.23
+ORD-01089,09-08-2021,East,Furniture,Consumer,Bookshelf,680.72,1,0.1,-14.36
+ORD-00771,10-08-2021,North,Furniture,Home Office,Filing Cabinet,207.81,5,0,39
+ORD-00502,10-08-2021,South,Technology,Corporate,Printer,766.29,1,0.2,14.81
+ORD-00652,11-08-2021,North,Technology,Consumer,Router,794.89,2,0.1,134.22
+ORD-00986,11-08-2021,West,Office Supplies,Consumer,Pen Set,10.93,3,0.1,0.52
+ORD-00123,14-08-2021,North,Office Supplies,Consumer,Paper,93.77,6,0.1,9.67
+ORD-00003,14-08-2021,West,Furniture,Consumer,Desk,260.13,2,0.1,3.89
+ORD-00842,16-08-2021,North,Technology,Corporate,Keyboard,810.22,5,0.1,118.54
+ORD-00730,19-08-2021,North,Office Supplies,Corporate,Pen Set,65.72,7,0,11.18
+ORD-00316,21-08-2021,West,Technology,Consumer,Router,792.44,7,0.2,5.63
+ORD-00255,23-08-2021,North,Office Supplies,Consumer,Paper,56.37,4,0.4,-2.95
+ORD-00372,24-08-2021,North,Furniture,Consumer,Office Chair,787.63,1,0,66.1
+ORD-00156,25-08-2021,North,Technology,Consumer,Laptop,1133.8,6,0.05,101.63
+ORD-00446,26-08-2021,South,Furniture,Consumer,Bookshelf,191.39,4,0.15,26.65
+ORD-00237,27-08-2021,West,Technology,Home Office,Printer,1385.18,3,0.3,13.93
+ORD-00479,27-08-2021,East,Technology,Home Office,Router,2357.64,2,0,327.39
+ORD-00162,28-08-2021,North,Office Supplies,Home Office,Stapler,17.92,7,0,1.97
+ORD-00108,29-08-2021,West,Furniture,Corporate,Table,1454.55,4,0.05,63.28
+ORD-00819,30-08-2021,West,Technology,Corporate,Printer,319.7,6,0,54.54
+ORD-00822,30-08-2021,South,Technology,Corporate,Monitor,412.11,2,0.15,68.22
+ORD-00311,31-08-2021,West,Office Supplies,Home Office,Stapler,60.4,3,0.3,-0.53
+ORD-00122,03-09-2021,South,Furniture,Consumer,Bookshelf,271.44,7,0.3,10.25
+ORD-01049,03-09-2021,West,Technology,Consumer,Printer,481.93,6,0.2,-5.31
+ORD-00859,04-09-2021,West,Furniture,Corporate,Table,600.96,4,0.05,143.79
+ORD-00080,05-09-2021,South,Office Supplies,Consumer,Pen Set,24.76,1,0.15,3.11
+ORD-01132,06-09-2021,North,Furniture,Corporate,Table,308.32,4,0.2,13
+ORD-00641,07-09-2021,West,Technology,Consumer,Router,1042.87,5,0,191.73
+ORD-00283,07-09-2021,West,Office Supplies,Consumer,Paper,29.43,5,0.05,4.72
+ORD-00736,07-09-2021,West,Office Supplies,Home Office,Binder,90.91,6,0.15,16.92
+ORD-00312,09-09-2021,West,Office Supplies,Home Office,Stapler,161.78,6,0.05,29.14
+ORD-01071,13-09-2021,South,Office Supplies,Consumer,Pen Set,106.78,1,0.1,18.89
+ORD-00049,17-09-2021,East,Office Supplies,Home Office,Binder,47.39,5,0,7.11
+ORD-00257,17-09-2021,East,Technology,Consumer,Printer,555.76,5,0.2,-4.26
+ORD-00416,17-09-2021,North,Furniture,Consumer,Table,427.89,1,0.2,38.78
+ORD-00711,19-09-2021,South,Office Supplies,Home Office,Binder,21.52,3,0,4.51
+ORD-00827,21-09-2021,North,Office Supplies,Consumer,Notebook,47.58,6,0.3,-0.04
+ORD-00550,21-09-2021,West,Furniture,Home Office,Bookshelf,1533.58,6,0.2,59.86
+ORD-00060,24-09-2021,South,Furniture,Consumer,Filing Cabinet,241.46,2,0.2,-10.95
+ORD-00098,24-09-2021,East,Furniture,Consumer,Table,90.18,3,0.2,0.78
+ORD-00191,25-09-2021,North,Furniture,Consumer,Bookshelf,169.1,3,0.05,39.38
+ORD-00813,27-09-2021,West,Office Supplies,Corporate,Pen Set,102.43,6,0.2,13.61
+ORD-00636,28-09-2021,North,Technology,Consumer,Monitor,1175.41,3,0.05,156.69
+ORD-00615,29-09-2021,South,Office Supplies,Corporate,Stapler,43.16,4,0.4,1.24
+ORD-00788,29-09-2021,South,Furniture,Consumer,Desk,1238.57,7,0.15,97.22
+ORD-00075,29-09-2021,East,Technology,Home Office,Router,3000,4,0,711.39
+ORD-01062,01-10-2021,East,Office Supplies,Corporate,Binder,180,7,0.1,18.41
+ORD-01149,03-10-2021,South,Technology,Consumer,Laptop,1028.28,5,0.4,-81.44
+ORD-00587,04-10-2021,South,Technology,Consumer,Router,1108.42,7,0.2,78.04
+ORD-00941,06-10-2021,West,Furniture,Consumer,Desk,1600,6,0,433.23
+ORD-01183,06-10-2021,South,Furniture,Corporate,Filing Cabinet,150.94,6,0,18.36
+ORD-00422,11-10-2021,East,Office Supplies,Consumer,Notebook,14,3,0.2,0.94
+ORD-00666,12-10-2021,West,Technology,Consumer,Keyboard,810.62,4,0.05,51.11
+ORD-00184,14-10-2021,East,Furniture,Consumer,Bookshelf,362.17,2,0.1,1.91
+ORD-00175,14-10-2021,North,Furniture,Corporate,Desk,463.51,1,0.15,0.16
+ORD-00008,15-10-2021,North,Office Supplies,Consumer,Pen Set,56.71,4,0.2,2.05
+ORD-00875,15-10-2021,East,Office Supplies,Home Office,Notebook,36.18,6,0.05,8.62
+ORD-00866,16-10-2021,East,Technology,Consumer,Laptop,899.03,6,0.15,120.56
+ORD-00932,19-10-2021,North,Furniture,Corporate,Office Chair,670.2,5,0.15,107.27
+ORD-00204,19-10-2021,East,Office Supplies,Corporate,Notebook,23.93,4,0.1,2.52
+ORD-00043,20-10-2021,North,Furniture,Corporate,Office Chair,93.79,2,0.05,18.08
+ORD-00086,20-10-2021,South,Office Supplies,Consumer,Pen Set,57.19,2,0.05,7.01
+ORD-00982,22-10-2021,South,Furniture,Consumer,Desk,439.61,6,0,63.52
+ORD-01194,24-10-2021,East,Office Supplies,Home Office,Paper,94.07,1,0,9.59
+ORD-00223,25-10-2021,South,Furniture,Corporate,Bookshelf,544.42,1,0.05,18.21
+ORD-00110,27-10-2021,South,Technology,Home Office,Monitor,943.88,1,0.1,180.37
+ORD-01064,27-10-2021,North,Furniture,Corporate,Office Chair,774.19,2,0.15,11.74
+ORD-01041,28-10-2021,West,Technology,Consumer,Monitor,555.01,7,0.2,41.86
+ORD-00541,01-11-2021,South,Furniture,Home Office,Desk,400.69,4,0,41.08
+ORD-01045,02-11-2021,North,Furniture,Consumer,Desk,492.26,5,0,89.02
+ORD-00906,02-11-2021,East,Office Supplies,Corporate,Pen Set,152.12,2,0,20.42
+ORD-00892,03-11-2021,West,Office Supplies,Corporate,Stapler,47.41,3,0.05,0.79
+ORD-01077,05-11-2021,East,Furniture,Corporate,Bookshelf,435.02,1,0.15,-4.86
+ORD-01197,08-11-2021,East,Office Supplies,Consumer,Stapler,77.95,2,0.15,7.67
+ORD-00430,11-11-2021,South,Office Supplies,Home Office,Pen Set,28.11,2,0.1,3.6
+ORD-00212,13-11-2021,North,Furniture,Corporate,Filing Cabinet,596.77,7,0.05,19.07
+ORD-00177,13-11-2021,East,Office Supplies,Home Office,Binder,35.63,6,0.05,3.74
+ORD-00015,14-11-2021,South,Technology,Consumer,Router,474.07,5,0,23.75
+ORD-00774,14-11-2021,West,Technology,Corporate,Laptop,2897.47,4,0.2,-118.04
+ORD-00236,17-11-2021,East,Technology,Consumer,Laptop,1056.85,7,0,239.89
+ORD-00395,17-11-2021,West,Office Supplies,Corporate,Stapler,19.41,6,0.2,0.01
+ORD-00727,19-11-2021,South,Technology,Home Office,Monitor,1405.8,3,0.2,111.27
+ORD-00697,20-11-2021,North,Office Supplies,Consumer,Paper,61.67,5,0.05,10.49
+ORD-00225,20-11-2021,West,Office Supplies,Consumer,Paper,25.31,6,0.05,4.71
+ORD-00174,21-11-2021,West,Office Supplies,Home Office,Paper,27.11,7,0.4,-3.03
+ORD-00793,21-11-2021,North,Office Supplies,Consumer,Binder,18.6,3,0.15,3.16
+ORD-00461,22-11-2021,West,Office Supplies,Consumer,Pen Set,26.92,1,0.4,-0.46
+ORD-00681,22-11-2021,South,Office Supplies,Corporate,Binder,26.56,4,0,6.41
+ORD-01119,22-11-2021,East,Furniture,Consumer,Bookshelf,1200.63,5,0.2,-34.57
+ORD-01137,25-11-2021,West,Office Supplies,Consumer,Paper,100.58,5,0.15,0.59
+ORD-00676,26-11-2021,South,Furniture,Home Office,Bookshelf,186.37,1,0.1,30.84
+ORD-00318,28-11-2021,North,Furniture,Consumer,Filing Cabinet,491.01,5,0.15,27.93
+ORD-00713,29-11-2021,East,Furniture,Home Office,Filing Cabinet,340.27,7,0.1,12.1
+ORD-00731,30-11-2021,West,Office Supplies,Home Office,Stapler,54.49,1,0.4,1.71
+ORD-00317,02-12-2021,North,Furniture,Corporate,Office Chair,308.11,3,0,69.41
+ORD-00760,02-12-2021,North,Furniture,Consumer,Desk,332.27,4,0.1,22.18
+ORD-01033,03-12-2021,East,Office Supplies,Corporate,Stapler,89.5,2,0.15,5.46
+ORD-00737,03-12-2021,North,Technology,Consumer,Router,1799.88,7,0.1,89.84
+ORD-01009,07-12-2021,South,Furniture,Consumer,Table,785.73,5,0,192.86
+ORD-00886,09-12-2021,North,Technology,Consumer,Laptop,2843.43,2,0.1,337.32
+ORD-00662,09-12-2021,South,Office Supplies,Home Office,Notebook,13.9,6,0.05,0.43
+ORD-00013,10-12-2021,West,Technology,Corporate,Router,321.13,6,0.05,63.85
+ORD-00557,11-12-2021,North,Office Supplies,Consumer,Binder,39.87,1,0.1,7.53
+ORD-00631,12-12-2021,North,Technology,Consumer,Printer,1741.33,3,0,102.76
+ORD-00215,12-12-2021,North,Office Supplies,Consumer,Notebook,71.48,6,0.2,10.62
+ORD-01002,12-12-2021,North,Office Supplies,Consumer,Binder,65.42,5,0.05,9.15
+ORD-00377,12-12-2021,South,Office Supplies,Consumer,Paper,14.36,1,0.15,-0.07
+ORD-00757,13-12-2021,East,Furniture,Consumer,Bookshelf,292.28,2,0.4,-21.69
+ORD-00805,14-12-2021,North,Furniture,Consumer,Office Chair,506.03,1,0.05,21.82
+ORD-00471,14-12-2021,West,Office Supplies,Consumer,Paper,22.31,3,0.15,0.97
+ORD-00739,14-12-2021,West,Furniture,Corporate,Office Chair,381.99,4,0.3,-18.35
+ORD-00603,15-12-2021,West,Technology,Consumer,Keyboard,238.09,6,0.2,1.35
+ORD-00432,15-12-2021,East,Office Supplies,Corporate,Binder,38.55,5,0.05,4.54
+ORD-01036,21-12-2021,South,Office Supplies,Consumer,Stapler,13.85,7,0.05,1.44
+ORD-01139,22-12-2021,East,Furniture,Corporate,Table,1344.83,6,0.1,27.93
+ORD-00059,22-12-2021,East,Furniture,Consumer,Office Chair,152.62,6,0.05,15.07
+ORD-00062,24-12-2021,West,Technology,Consumer,Keyboard,2104.85,3,0.05,317.17
+ORD-00878,24-12-2021,West,Technology,Home Office,Printer,727.34,6,0.15,-6.35
+ORD-00512,25-12-2021,South,Furniture,Corporate,Table,86.65,4,0.05,8.81
+ORD-00391,26-12-2021,East,Furniture,Consumer,Table,399.98,1,0.4,-26.17
+ORD-00378,27-12-2021,South,Technology,Home Office,Router,1278.88,4,0.2,-16.01
+ORD-00360,29-12-2021,East,Furniture,Corporate,Filing Cabinet,593.63,1,0.2,74.86
+ORD-00895,30-12-2021,South,Technology,Home Office,Printer,588.7,2,0,72.1
+ORD-00463,30-12-2021,South,Office Supplies,Consumer,Paper,25.21,4,0,1.75
+ORD-00493,05-01-2022,South,Office Supplies,Home Office,Pen Set,18.05,4,0.05,4.02
+ORD-01065,05-01-2022,West,Office Supplies,Consumer,Pen Set,56.68,5,0.15,3.68
+ORD-01098,08-01-2022,West,Furniture,Corporate,Table,118.31,3,0.2,1.84
+ORD-01073,10-01-2022,West,Furniture,Consumer,Desk,518.05,6,0.15,40.73
+ORD-00247,11-01-2022,South,Office Supplies,Consumer,Binder,23.75,1,0,1.69
+ORD-00042,12-01-2022,West,Office Supplies,Home Office,Binder,46.81,3,0,6.04
+ORD-00234,13-01-2022,East,Office Supplies,Consumer,Paper,40.03,5,0.15,5.04
+ORD-00051,15-01-2022,South,Furniture,Home Office,Table,573.3,7,0.1,46.72
+ORD-00014,17-01-2022,West,Furniture,Corporate,Bookshelf,413.89,3,0.2,31.52
+ORD-00742,19-01-2022,West,Office Supplies,Consumer,Notebook,67.26,6,0,12.74
+ORD-01134,19-01-2022,South,Technology,Consumer,Printer,1753.6,1,0.2,-42.24
+ORD-00207,21-01-2022,East,Office Supplies,Consumer,Paper,135.6,5,0.1,4.44
+ORD-00714,21-01-2022,North,Furniture,Corporate,Office Chair,437.97,6,0.1,52.57
+ORD-00128,22-01-2022,North,Technology,Consumer,Monitor,610.69,5,0.1,53.57
+ORD-00489,22-01-2022,South,Furniture,Consumer,Desk,122.06,7,0.15,16.63
+ORD-00423,24-01-2022,West,Office Supplies,Corporate,Paper,28.23,2,0.1,4.52
+ORD-00657,24-01-2022,West,Office Supplies,Consumer,Binder,8.81,3,0.2,0.52
+ORD-00089,26-01-2022,West,Technology,Corporate,Monitor,424.93,3,0.4,15.95
+ORD-01148,27-01-2022,East,Technology,Corporate,Keyboard,226.67,4,0.2,0.2
+ORD-00320,27-01-2022,East,Furniture,Consumer,Filing Cabinet,618.1,6,0,136.72
+ORD-00645,30-01-2022,South,Office Supplies,Consumer,Stapler,61.14,6,0.05,7.63
+ORD-01061,30-01-2022,North,Office Supplies,Home Office,Binder,9.79,4,0,2.05
+ORD-00911,30-01-2022,North,Technology,Consumer,Laptop,229.4,3,0.3,-20.12
+ORD-00173,01-02-2022,East,Technology,Corporate,Monitor,1894.44,3,0.1,121.45
+ORD-00370,01-02-2022,North,Office Supplies,Consumer,Paper,50.86,7,0,6.93
+ORD-00864,02-02-2022,South,Furniture,Consumer,Bookshelf,916.45,4,0.2,28.3
+ORD-01058,02-02-2022,West,Office Supplies,Home Office,Stapler,30.89,6,0,5.02
+ORD-00002,04-02-2022,West,Office Supplies,Corporate,Notebook,47.41,2,0,7
+ORD-00734,05-02-2022,West,Furniture,Corporate,Office Chair,380.39,3,0,50.22
+ORD-00836,08-02-2022,West,Office Supplies,Consumer,Binder,27.3,7,0,5.76
+ORD-00402,09-02-2022,South,Technology,Home Office,Printer,929.76,4,0,145.54
+ORD-00815,10-02-2022,North,Furniture,Consumer,Desk,435.43,1,0.15,30.22
+ORD-00210,11-02-2022,West,Office Supplies,Consumer,Binder,49.03,1,0.2,5.2
+ORD-00050,11-02-2022,North,Technology,Consumer,Printer,561.87,2,0,136.05
+ORD-00598,12-02-2022,East,Furniture,Home Office,Table,391.3,3,0.1,61.19
+ORD-00602,12-02-2022,East,Technology,Consumer,Router,1079,6,0.05,80.07
+ORD-00112,14-02-2022,East,Furniture,Consumer,Filing Cabinet,428.07,4,0.1,42.14
+ORD-00107,14-02-2022,West,Office Supplies,Consumer,Notebook,68.27,2,0,13.19
+ORD-00766,14-02-2022,East,Office Supplies,Corporate,Binder,90.69,6,0.15,9.18
+ORD-00025,15-02-2022,West,Technology,Consumer,Laptop,3000,5,0,516.69
+ORD-00806,15-02-2022,South,Furniture,Consumer,Table,1000.28,1,0,224.11
+ORD-00690,17-02-2022,East,Office Supplies,Consumer,Binder,36.03,6,0.1,3.36
+ORD-00278,17-02-2022,South,Furniture,Corporate,Table,220.46,2,0.3,-8.83
+ORD-00918,19-02-2022,West,Technology,Corporate,Router,415.2,4,0.2,25.03
+ORD-00613,19-02-2022,East,Office Supplies,Corporate,Binder,42.53,2,0.3,3.67
+ORD-00160,19-02-2022,South,Office Supplies,Consumer,Notebook,55.49,5,0,8.07
+ORD-00476,20-02-2022,South,Furniture,Consumer,Desk,244.42,1,0,16.49
+ORD-00955,21-02-2022,North,Technology,Consumer,Printer,2067.96,1,0,87.13
+ORD-00016,22-02-2022,East,Office Supplies,Corporate,Pen Set,11.88,7,0.15,-0.22
+ORD-00725,22-02-2022,South,Technology,Corporate,Monitor,787.01,7,0,164.3
+ORD-00249,23-02-2022,North,Furniture,Home Office,Bookshelf,163.12,6,0.1,-1.4
+ORD-00106,23-02-2022,East,Office Supplies,Corporate,Pen Set,32.51,1,0,8.4
+ORD-00990,24-02-2022,North,Office Supplies,Home Office,Notebook,37.39,3,0.1,0.73
+ORD-00213,26-02-2022,West,Furniture,Corporate,Filing Cabinet,147.47,1,0.1,27.01
+ORD-00639,04-03-2022,North,Office Supplies,Corporate,Pen Set,99.51,4,0.2,7.16
+ORD-00559,04-03-2022,South,Technology,Corporate,Monitor,2439.65,6,0.4,-14.56
+ORD-00261,05-03-2022,East,Technology,Consumer,Keyboard,654.18,7,0.15,-7.61
+ORD-01133,06-03-2022,East,Office Supplies,Consumer,Pen Set,95.02,3,0.15,6.26
+ORD-00135,07-03-2022,North,Technology,Corporate,Keyboard,405.39,5,0.05,43.58
+ORD-00692,07-03-2022,East,Office Supplies,Corporate,Paper,22.97,4,0.2,-1.8
+ORD-00745,07-03-2022,West,Office Supplies,Consumer,Binder,65.43,4,0.15,4.54
+ORD-00071,08-03-2022,North,Furniture,Consumer,Desk,1093.36,3,0.2,81.59
+ORD-00484,10-03-2022,West,Technology,Corporate,Monitor,1222.48,1,0,288.97
+ORD-00105,10-03-2022,South,Office Supplies,Corporate,Pen Set,35.11,2,0.15,2.33
+ORD-00716,13-03-2022,East,Technology,Home Office,Monitor,547.42,7,0.1,18.2
+ORD-01012,14-03-2022,West,Technology,Consumer,Laptop,582.17,2,0.1,99.81
+ORD-00591,15-03-2022,South,Office Supplies,Corporate,Pen Set,38.01,6,0,2.57
+ORD-00686,16-03-2022,West,Office Supplies,Consumer,Paper,16.5,3,0,1.51
+ORD-00852,16-03-2022,East,Office Supplies,Consumer,Binder,40.45,5,0.3,-5.23
+ORD-00860,16-03-2022,South,Furniture,Consumer,Filing Cabinet,400.8,1,0.2,23.25
+ORD-00596,17-03-2022,North,Technology,Home Office,Keyboard,1695.88,6,0.05,180.25
+ORD-01087,17-03-2022,East,Furniture,Corporate,Filing Cabinet,621.19,6,0.05,141.33
+ORD-01199,18-03-2022,East,Technology,Consumer,Keyboard,739.02,7,0.05,54.05
+ORD-00551,19-03-2022,North,Furniture,Home Office,Bookshelf,322.66,3,0,76.46
+ORD-00428,20-03-2022,South,Furniture,Home Office,Filing Cabinet,231.83,3,0.1,23.72
+ORD-00472,21-03-2022,East,Office Supplies,Consumer,Binder,24.24,1,0.2,0.97
+ORD-00092,21-03-2022,West,Technology,Home Office,Keyboard,495.71,3,0.3,16.45
+ORD-00103,21-03-2022,North,Technology,Home Office,Printer,2631.18,3,0.1,73.66
+ORD-00654,21-03-2022,East,Technology,Consumer,Router,236.7,4,0.2,-16.13
+ORD-00291,25-03-2022,South,Office Supplies,Consumer,Paper,53.54,3,0,4.84
+ORD-01001,26-03-2022,West,Technology,Corporate,Laptop,868.55,6,0.05,82.39
+ORD-00336,26-03-2022,North,Office Supplies,Consumer,Notebook,42.74,4,0.2,-3.36
+ORD-00837,26-03-2022,North,Office Supplies,Corporate,Stapler,25.63,7,0.1,3.6
+ORD-00227,27-03-2022,East,Technology,Corporate,Router,538.76,2,0.05,56.3
+ORD-00885,03-04-2022,East,Furniture,Home Office,Filing Cabinet,697.49,5,0.4,-70.21
+ORD-00166,04-04-2022,North,Furniture,Corporate,Bookshelf,609.16,6,0.15,-9.77
+ORD-00741,08-04-2022,North,Office Supplies,Consumer,Paper,93.73,6,0,19.34
+ORD-00514,08-04-2022,West,Furniture,Home Office,Filing Cabinet,401.65,2,0.05,34.74
+ORD-00867,12-04-2022,South,Technology,Corporate,Monitor,163.11,4,0.2,0.33
+ORD-00849,12-04-2022,East,Office Supplies,Consumer,Paper,110.91,3,0.2,7.73
+ORD-01025,15-04-2022,South,Technology,Corporate,Keyboard,231.05,2,0.05,54.88
+ORD-00149,15-04-2022,West,Furniture,Home Office,Table,327.86,6,0.15,0.13
+ORD-00028,17-04-2022,North,Office Supplies,Home Office,Paper,53.86,6,0.2,0.28
+ORD-00524,19-04-2022,North,Furniture,Consumer,Filing Cabinet,243.39,7,0.15,38.28
+ORD-00794,20-04-2022,North,Furniture,Consumer,Filing Cabinet,580.35,6,0.1,82.04
+ORD-00605,21-04-2022,North,Technology,Home Office,Printer,1024.05,1,0.4,35.98
+ORD-00433,21-04-2022,East,Furniture,Home Office,Table,1155.31,3,0.2,-62.03
+ORD-00302,22-04-2022,South,Furniture,Consumer,Filing Cabinet,605.17,2,0,38.78
+ORD-01040,23-04-2022,East,Furniture,Home Office,Desk,175.73,6,0.15,7.84
+ORD-00038,24-04-2022,East,Office Supplies,Consumer,Stapler,35.61,6,0.15,-0.22
+ORD-00553,25-04-2022,North,Furniture,Consumer,Desk,552.24,7,0.15,67.52
+ORD-00482,26-04-2022,West,Furniture,Corporate,Table,1016.9,3,0.15,-43.85
+ORD-00334,27-04-2022,West,Technology,Consumer,Laptop,1609.75,4,0.15,64.87
+ORD-00388,29-04-2022,North,Office Supplies,Home Office,Pen Set,18.45,7,0.1,0.31
+ORD-00545,29-04-2022,South,Technology,Consumer,Monitor,2958.96,7,0.2,197.16
+ORD-00090,30-04-2022,East,Office Supplies,Home Office,Paper,55.5,6,0.2,7.48
+ORD-00084,01-05-2022,South,Technology,Corporate,Printer,473.31,5,0,125.55
+ORD-00101,01-05-2022,North,Office Supplies,Home Office,Paper,127.01,4,0,15.64
+ORD-00582,02-05-2022,North,Furniture,Corporate,Desk,1465.32,4,0.1,225.51
+ORD-00611,03-05-2022,West,Office Supplies,Corporate,Stapler,104.09,6,0.2,0.86
+ORD-01097,05-05-2022,North,Technology,Corporate,Laptop,1208.43,1,0.2,167.19
+ORD-01080,06-05-2022,East,Furniture,Consumer,Desk,1600,6,0.15,-47.34
+ORD-00816,07-05-2022,West,Office Supplies,Consumer,Stapler,110.91,6,0,22.85
+ORD-00589,08-05-2022,North,Technology,Corporate,Router,373.67,1,0.1,60.62
+ORD-01016,08-05-2022,North,Office Supplies,Corporate,Stapler,19.12,7,0,3.34
+ORD-00868,09-05-2022,North,Furniture,Consumer,Filing Cabinet,257.57,5,0.1,33.55
+ORD-01086,10-05-2022,North,Furniture,Home Office,Filing Cabinet,412.39,3,0,89.81
+ORD-00019,11-05-2022,North,Office Supplies,Consumer,Paper,24.22,6,0.2,0.71
+ORD-00963,12-05-2022,West,Furniture,Corporate,Desk,407.62,5,0.15,25.41
+ORD-01125,13-05-2022,South,Furniture,Home Office,Bookshelf,491.07,2,0,78.64
+ORD-00513,13-05-2022,East,Office Supplies,Home Office,Stapler,67.91,5,0.1,5.53
+ORD-00459,13-05-2022,East,Furniture,Consumer,Office Chair,442.56,2,0.1,64.05
+ORD-00093,14-05-2022,North,Office Supplies,Home Office,Paper,58.75,1,0.2,-1.26
+ORD-01024,15-05-2022,North,Technology,Home Office,Laptop,396.46,6,0.2,23.04
+ORD-01093,16-05-2022,North,Office Supplies,Home Office,Pen Set,39.06,3,0,2.64
+ORD-00590,17-05-2022,East,Furniture,Consumer,Office Chair,547.65,4,0.1,55.15
+ORD-01126,17-05-2022,North,Office Supplies,Consumer,Notebook,33.27,5,0.1,-0.64
+ORD-01144,18-05-2022,West,Furniture,Consumer,Table,310.34,2,0,45.66
+ORD-00723,19-05-2022,North,Office Supplies,Home Office,Stapler,42.45,2,0.2,-1.02
+ORD-00361,20-05-2022,East,Office Supplies,Consumer,Notebook,47.18,4,0,3.66
+ORD-00865,21-05-2022,East,Office Supplies,Home Office,Stapler,85.95,3,0.15,10.24
+ORD-00775,21-05-2022,West,Office Supplies,Corporate,Binder,28.69,2,0,2.38
+ORD-00477,22-05-2022,East,Office Supplies,Home Office,Stapler,53.15,6,0,13.17
+ORD-01163,23-05-2022,North,Furniture,Home Office,Office Chair,436.61,5,0.15,13.76
+ORD-00650,24-05-2022,West,Office Supplies,Home Office,Binder,31.36,7,0.05,3.9
+ORD-00856,25-05-2022,North,Technology,Consumer,Monitor,521.83,3,0.1,13.21
+ORD-00297,26-05-2022,South,Furniture,Corporate,Bookshelf,606.49,2,0.2,66.53
+ORD-01007,27-05-2022,West,Office Supplies,Consumer,Notebook,20.02,3,0.15,0.85
+ORD-00780,27-05-2022,South,Technology,Home Office,Router,2379.88,7,0.05,256.79
+ORD-01158,27-05-2022,West,Furniture,Consumer,Filing Cabinet,418.78,2,0,105.13
+ORD-00560,28-05-2022,West,Furniture,Consumer,Bookshelf,663.67,1,0.4,16.18
+ORD-00882,28-05-2022,North,Technology,Home Office,Monitor,1681.62,5,0.05,252.46
+ORD-01150,29-05-2022,South,Technology,Consumer,Router,346.29,5,0.2,9.37
+ORD-00146,31-05-2022,South,Technology,Corporate,Monitor,598.87,2,0.15,6.47
+ORD-01127,01-06-2022,South,Office Supplies,Consumer,Binder,32.17,7,0.15,1.33
+ORD-00643,01-06-2022,South,Furniture,Corporate,Office Chair,360.64,7,0.05,21.06
+ORD-00835,02-06-2022,North,Office Supplies,Consumer,Paper,23.76,4,0,4.3
+ORD-00125,03-06-2022,North,Furniture,Consumer,Bookshelf,260.44,7,0.2,29.46
+ORD-00151,04-06-2022,South,Technology,Consumer,Monitor,207.85,1,0.15,5.33
+ORD-00232,05-06-2022,East,Office Supplies,Consumer,Binder,57.84,6,0.3,4.06
+ORD-01042,05-06-2022,North,Office Supplies,Corporate,Binder,39.94,2,0.15,0.68
+ORD-00610,06-06-2022,South,Technology,Consumer,Monitor,390.09,5,0.2,64.92
+ORD-00037,07-06-2022,East,Furniture,Corporate,Bookshelf,235.99,2,0.2,33.14
+ORD-00006,08-06-2022,West,Office Supplies,Corporate,Stapler,24.64,5,0,4.28
+ORD-00668,11-06-2022,West,Office Supplies,Consumer,Pen Set,29.01,1,0,4.22
+ORD-00829,15-06-2022,West,Furniture,Home Office,Bookshelf,181.53,3,0.1,7.67
+ORD-00427,16-06-2022,West,Technology,Consumer,Keyboard,572.59,1,0.1,30.12
+ORD-00492,21-06-2022,East,Technology,Consumer,Printer,504.04,1,0.15,73.09
+ORD-00504,21-06-2022,West,Office Supplies,Corporate,Pen Set,29.4,3,0.15,2.17
+ORD-01023,22-06-2022,West,Furniture,Consumer,Table,817.37,6,0.1,52.98
+ORD-00921,29-06-2022,South,Office Supplies,Consumer,Paper,22.72,5,0,4.01
+ORD-00396,01-07-2022,South,Technology,Home Office,Laptop,544.32,6,0.1,97.74
+ORD-00558,02-07-2022,North,Office Supplies,Home Office,Paper,46.94,5,0,12.88
+ORD-00781,06-07-2022,South,Furniture,Consumer,Bookshelf,893.71,7,0.15,119.9
+ORD-00812,08-07-2022,West,Technology,Consumer,Laptop,737.84,5,0,100.54
+ORD-01141,11-07-2022,North,Technology,Consumer,Monitor,619.3,6,0.2,45.98
+ORD-00517,12-07-2022,North,Furniture,Corporate,Filing Cabinet,462.78,1,0.2,3.49
+ORD-00904,15-07-2022,South,Technology,Corporate,Keyboard,938.18,5,0.2,86.72
+ORD-00375,18-07-2022,South,Office Supplies,Consumer,Paper,71.56,4,0,8.85
+ORD-01004,19-07-2022,West,Office Supplies,Consumer,Binder,146.3,2,0,17.89
+ORD-00035,21-07-2022,North,Furniture,Home Office,Office Chair,390.37,1,0.15,-3.99
+ORD-00565,22-07-2022,North,Office Supplies,Home Office,Binder,71,1,0.4,-4.23
+ORD-00362,25-07-2022,South,Furniture,Consumer,Filing Cabinet,1011.89,5,0.4,49.29
+ORD-00358,26-07-2022,East,Furniture,Consumer,Filing Cabinet,921.26,7,0.2,99.7
+ORD-00389,27-07-2022,South,Furniture,Consumer,Office Chair,722.66,2,0.3,5.75
+ORD-00048,28-07-2022,East,Office Supplies,Corporate,Pen Set,90.33,3,0.05,2.73
+ORD-00364,29-07-2022,North,Office Supplies,Corporate,Notebook,83.32,2,0.05,10.76
+ORD-00579,29-07-2022,North,Furniture,Corporate,Filing Cabinet,274.51,6,0.3,-16.71
+ORD-00304,02-08-2022,South,Technology,Home Office,Monitor,860.15,7,0.3,-16.35
+ORD-00828,03-08-2022,North,Office Supplies,Consumer,Binder,73.6,7,0,16.31
+ORD-00740,05-08-2022,South,Office Supplies,Consumer,Binder,42.77,6,0.1,8.12
+ORD-00095,05-08-2022,West,Furniture,Consumer,Office Chair,609.45,5,0,43.74
+ORD-00179,08-08-2022,West,Technology,Consumer,Router,847.85,5,0.2,62.43
+ORD-00220,11-08-2022,South,Office Supplies,Consumer,Pen Set,30.16,4,0,5.78
+ORD-01037,11-08-2022,South,Office Supplies,Consumer,Paper,23.37,6,0.2,0.13
+ORD-00592,11-08-2022,South,Technology,Consumer,Monitor,431.6,5,0.05,48.33
+ORD-00345,15-08-2022,South,Furniture,Consumer,Desk,230.7,6,0,24.04
+ORD-00067,15-08-2022,West,Technology,Consumer,Printer,681.1,7,0.1,3.73
+ORD-01108,18-08-2022,South,Furniture,Corporate,Table,325.44,4,0,22.25
+ORD-00202,20-08-2022,South,Office Supplies,Home Office,Binder,174.02,6,0.1,16.71
+ORD-01154,21-08-2022,West,Technology,Consumer,Monitor,668.66,3,0.4,-58.39
+ORD-00843,21-08-2022,North,Office Supplies,Corporate,Stapler,60.73,6,0.05,5.59
+ORD-00840,23-08-2022,West,Furniture,Consumer,Bookshelf,1396.02,3,0.2,-69.58
+ORD-00943,27-08-2022,South,Furniture,Consumer,Office Chair,433.49,3,0.2,34.82
+ORD-00529,30-08-2022,East,Office Supplies,Home Office,Paper,69.74,4,0.05,10.11
+ORD-00642,31-08-2022,South,Furniture,Consumer,Table,234.38,5,0.15,7.2
+ORD-00324,31-08-2022,East,Furniture,Corporate,Desk,245.75,6,0.1,38.54
+ORD-01170,02-09-2022,West,Furniture,Consumer,Table,304.95,4,0.2,-6.56
+ORD-00153,02-09-2022,North,Technology,Consumer,Laptop,1384.27,5,0.15,175.88
+ORD-00804,03-09-2022,South,Technology,Consumer,Router,408.08,1,0,31.47
+ORD-01103,04-09-2022,South,Furniture,Corporate,Office Chair,815.32,5,0.3,60.73
+ORD-00669,04-09-2022,South,Office Supplies,Consumer,Notebook,44.45,7,0.15,5.46
+ORD-00715,06-09-2022,North,Furniture,Home Office,Filing Cabinet,1462.42,7,0.05,124.93
+ORD-01081,06-09-2022,East,Furniture,Consumer,Table,876.88,5,0.05,166.44
+ORD-00969,06-09-2022,South,Technology,Consumer,Keyboard,1039.07,5,0.15,152.42
+ORD-00530,07-09-2022,West,Office Supplies,Consumer,Paper,37.64,5,0.15,3.39
+ORD-01006,07-09-2022,South,Furniture,Consumer,Bookshelf,389.8,5,0.4,-64.99
+ORD-00733,08-09-2022,East,Office Supplies,Corporate,Pen Set,31.31,3,0.15,3.2
+ORD-00061,09-09-2022,South,Office Supplies,Corporate,Paper,24.05,6,0,3.26
+ORD-00527,11-09-2022,East,Furniture,Consumer,Office Chair,339.49,3,0.05,25.06
+ORD-00452,13-09-2022,North,Technology,Corporate,Monitor,2418.68,3,0.2,7.65
+ORD-00586,13-09-2022,West,Technology,Corporate,Keyboard,1944.37,3,0.1,252.24
+ORD-00264,13-09-2022,East,Furniture,Consumer,Table,290.42,4,0.05,66.73
+ORD-01067,14-09-2022,West,Office Supplies,Consumer,Pen Set,31.25,4,0.2,-1.57
+ORD-00577,14-09-2022,South,Technology,Home Office,Monitor,320.46,6,0,62.15
+ORD-00499,15-09-2022,West,Furniture,Consumer,Table,428.82,1,0.2,25.05
+ORD-00024,16-09-2022,South,Office Supplies,Corporate,Binder,63.42,1,0.05,12.91
+ORD-00862,17-09-2022,East,Office Supplies,Consumer,Pen Set,21.48,5,0,5.75
+ORD-01182,17-09-2022,West,Furniture,Consumer,Office Chair,279.57,6,0,39.17
+ORD-00438,17-09-2022,South,Office Supplies,Consumer,Pen Set,105.16,1,0.15,4.84
+ORD-00421,17-09-2022,West,Office Supplies,Home Office,Pen Set,71.87,7,0.05,16.01
+ORD-01143,22-09-2022,North,Technology,Consumer,Router,796.48,5,0.2,19.25
+ORD-00693,22-09-2022,East,Furniture,Consumer,Table,137.4,3,0.05,15.3
+ORD-00722,22-09-2022,South,Office Supplies,Consumer,Notebook,27.22,3,0.15,2.84
+ORD-00470,25-09-2022,South,Technology,Home Office,Router,313.68,6,0.15,21.67
+ORD-00491,25-09-2022,North,Technology,Corporate,Keyboard,1450,5,0,209.62
+ORD-00409,27-09-2022,East,Furniture,Consumer,Desk,1027.65,5,0.3,-16.52
+ORD-00680,29-09-2022,East,Technology,Consumer,Laptop,185.92,4,0,26.06
+ORD-00764,29-09-2022,North,Office Supplies,Consumer,Binder,68.26,3,0,14.45
+ORD-00754,29-09-2022,South,Technology,Corporate,Laptop,437.59,4,0.05,21.04
+ORD-00348,29-09-2022,West,Technology,Corporate,Keyboard,534.24,4,0.05,90.21
+ORD-00382,30-09-2022,West,Technology,Home Office,Keyboard,533.5,1,0.05,19.19
+ORD-00286,02-10-2022,South,Furniture,Corporate,Table,216.56,3,0.05,40.96
+ORD-00181,02-10-2022,South,Technology,Home Office,Printer,992.14,5,0.2,-29.88
+ORD-00319,03-10-2022,South,Furniture,Consumer,Table,843.95,5,0.1,78.64
+ORD-00081,05-10-2022,North,Office Supplies,Consumer,Stapler,54.37,3,0.05,11.88
+ORD-01109,06-10-2022,West,Technology,Home Office,Router,587.67,3,0,96.39
+ORD-00936,06-10-2022,South,Office Supplies,Consumer,Paper,99.26,7,0.2,5.55
+ORD-00926,14-10-2022,North,Technology,Corporate,Router,646.54,3,0.3,-11.24
+ORD-00694,14-10-2022,South,Technology,Corporate,Printer,517.99,4,0,51.47
+ORD-00949,16-10-2022,South,Office Supplies,Home Office,Binder,47.9,7,0,5.34
+ORD-00383,16-10-2022,East,Technology,Home Office,Printer,673.24,7,0,73.38
+ORD-00763,18-10-2022,East,Technology,Consumer,Router,1398.47,2,0,193.76
+ORD-00640,18-10-2022,North,Technology,Corporate,Laptop,1572.76,4,0.05,195.55
+ORD-00965,18-10-2022,West,Furniture,Consumer,Filing Cabinet,224.35,1,0.2,15.48
+ORD-00571,18-10-2022,South,Office Supplies,Corporate,Stapler,36.38,2,0.1,0.75
+ORD-00776,21-10-2022,North,Office Supplies,Consumer,Stapler,8.94,2,0,0.92
+ORD-00671,23-10-2022,West,Office Supplies,Consumer,Binder,20.83,4,0,0.92
+ORD-00340,24-10-2022,North,Technology,Corporate,Keyboard,848.57,1,0.05,31.27
+ORD-00293,25-10-2022,North,Office Supplies,Corporate,Pen Set,11.06,5,0.1,0.96
+ORD-00448,28-10-2022,West,Office Supplies,Corporate,Stapler,13.77,1,0.1,2.2
+ORD-01083,31-10-2022,East,Office Supplies,Corporate,Pen Set,46.24,2,0.1,7.56
+ORD-00274,01-11-2022,South,Technology,Corporate,Laptop,1235.77,1,0.4,-138
+ORD-01054,01-11-2022,North,Office Supplies,Consumer,Stapler,116.44,6,0.15,0.82
+ORD-00684,01-11-2022,East,Office Supplies,Consumer,Pen Set,57.94,1,0.15,7.44
+ORD-00515,02-11-2022,West,Office Supplies,Home Office,Stapler,29.36,2,0.1,5.12
+ORD-00451,03-11-2022,East,Office Supplies,Corporate,Notebook,67.21,5,0,15.44
+ORD-00683,03-11-2022,South,Furniture,Consumer,Filing Cabinet,96.34,6,0.1,9.17
+ORD-00195,03-11-2022,North,Office Supplies,Corporate,Paper,47.45,1,0.1,6.68
+ORD-00649,04-11-2022,West,Office Supplies,Consumer,Pen Set,47.81,5,0,10.88
+ORD-00751,05-11-2022,West,Office Supplies,Consumer,Paper,40.3,3,0.05,8.52
+ORD-00999,06-11-2022,West,Office Supplies,Consumer,Notebook,23.82,3,0.2,2.71
+ORD-00200,06-11-2022,East,Office Supplies,Home Office,Paper,29.78,3,0,1.33
+ORD-00503,07-11-2022,West,Office Supplies,Consumer,Notebook,68.28,4,0.4,-11.01
+ORD-00853,08-11-2022,West,Technology,Consumer,Monitor,400.35,3,0.3,-33.6
+ORD-00337,08-11-2022,West,Furniture,Corporate,Bookshelf,249.57,3,0.2,-18.13
+ORD-00466,12-11-2022,West,Furniture,Corporate,Desk,205.52,7,0.2,-7.7
+ORD-00609,13-11-2022,South,Office Supplies,Consumer,Paper,43.93,6,0,5.14
+ORD-00064,14-11-2022,North,Office Supplies,Home Office,Stapler,28.52,5,0,1.72
+ORD-00861,15-11-2022,West,Technology,Consumer,Keyboard,660.37,5,0,57.62
+ORD-00797,15-11-2022,East,Furniture,Corporate,Filing Cabinet,484.52,3,0.1,95.06
+ORD-00208,16-11-2022,North,Furniture,Consumer,Desk,673.08,7,0.1,90.29
+ORD-00355,17-11-2022,West,Office Supplies,Consumer,Binder,63.52,2,0.05,10.92
+ORD-00417,17-11-2022,East,Furniture,Corporate,Desk,115.29,6,0.1,13.99
+ORD-00046,19-11-2022,West,Office Supplies,Home Office,Pen Set,50.16,1,0,5.72
+ORD-00959,20-11-2022,East,Office Supplies,Consumer,Binder,158.18,5,0.1,23.5
+ORD-00404,20-11-2022,North,Furniture,Home Office,Desk,215.07,4,0,30.32
+ORD-00441,22-11-2022,North,Furniture,Consumer,Table,305.14,5,0.2,1.64
+ORD-00947,23-11-2022,North,Furniture,Consumer,Table,439.33,2,0.1,38.7
+ORD-00325,25-11-2022,North,Office Supplies,Corporate,Pen Set,71.36,6,0.15,7.82
+ORD-00012,26-11-2022,East,Office Supplies,Home Office,Notebook,92.16,6,0.1,19.35
+ORD-00914,02-12-2022,East,Furniture,Consumer,Bookshelf,102.35,4,0.15,0.42
+ORD-00851,02-12-2022,West,Technology,Consumer,Laptop,403.83,1,0,96.3
+ORD-00594,02-12-2022,West,Furniture,Consumer,Table,296.6,4,0.1,14.71
+ORD-00894,03-12-2022,West,Technology,Corporate,Laptop,236.34,2,0.05,14.92
+ORD-01198,05-12-2022,South,Furniture,Home Office,Table,133.3,6,0,7.36
+ORD-00141,06-12-2022,North,Furniture,Consumer,Office Chair,443.42,4,0.15,17.77
+ORD-00555,09-12-2022,East,Office Supplies,Consumer,Stapler,42.77,6,0.2,4.19
+ORD-00772,12-12-2022,West,Office Supplies,Home Office,Notebook,69.65,6,0.2,10.92
+ORD-00265,16-12-2022,North,Office Supplies,Consumer,Pen Set,99.85,6,0.2,6.03
+ORD-01082,16-12-2022,West,Furniture,Consumer,Office Chair,379.66,7,0.2,18.6
+ORD-01088,17-12-2022,East,Technology,Corporate,Printer,1038.56,1,0,188.76
+ORD-00347,19-12-2022,East,Furniture,Corporate,Office Chair,909.93,6,0.2,-22.4
+ORD-00356,20-12-2022,West,Technology,Consumer,Monitor,1115.1,3,0.3,38.56
+ORD-00145,21-12-2022,East,Technology,Home Office,Keyboard,2783.39,3,0.05,519.35
+ORD-00511,24-12-2022,North,Technology,Home Office,Printer,321.37,1,0.05,33.97
+ORD-01117,25-12-2022,South,Furniture,Corporate,Filing Cabinet,337.65,1,0.2,40.2
+ORD-01056,25-12-2022,South,Technology,Home Office,Printer,371.77,2,0.05,77.38
+ORD-00161,26-12-2022,East,Office Supplies,Home Office,Stapler,53.86,6,0.1,2.31
+ORD-00691,27-12-2022,South,Technology,Consumer,Router,691.4,4,0.3,-2.17
+ORD-00810,27-12-2022,East,Office Supplies,Corporate,Pen Set,26.44,7,0.05,2.84
+ORD-01169,29-12-2022,North,Office Supplies,Corporate,Pen Set,41.15,7,0,11.1
+ORD-00401,29-12-2022,North,Furniture,Consumer,Bookshelf,207.95,4,0.1,7.74
+ORD-00820,30-12-2022,West,Technology,Home Office,Router,459.24,4,0,95.45

@@ -1,0 +1,24 @@
+-- Create these measures in Power BI after importing sales_dashboard_data.csv
+Total Sales = SUM('sales_dashboard_data'[Sales])
+
+Total Profit = SUM('sales_dashboard_data'[Profit])
+
+Total Orders = DISTINCTCOUNT('sales_dashboard_data'[Order ID])
+
+Total Quantity = SUM('sales_dashboard_data'[Quantity])
+
+Profit Margin = DIVIDE([Total Profit], [Total Sales], 0)
+
+Average Order Value = DIVIDE([Total Sales], [Total Orders], 0)
+
+Sales Previous Year =
+CALCULATE([Total Sales], SAMEPERIODLASTYEAR('Calendar'[Date]))
+
+Sales YoY Growth % =
+DIVIDE([Total Sales] - [Sales Previous Year], [Sales Previous Year], 0)
+
+Profit Previous Year =
+CALCULATE([Total Profit], SAMEPERIODLASTYEAR('Calendar'[Date]))
+
+Profit YoY Growth % =
+DIVIDE([Total Profit] - [Profit Previous Year], [Profit Previous Year], 0)
